@@ -19046,9 +19046,194 @@
         114
       ],
       "refreshIssue": {
-        "code": "backfill-pending",
+        "code": "source-data-error",
         "attemptedAt": "2026-12-02T06:59:19.252Z",
-        "preservedPreviousBoxScore": false
+        "preservedPreviousBoxScore": false,
+        "sourceErrorCode": "counter-invalid",
+        "identityObservations": [
+          {
+            "gameId": 1618942,
+            "teamId": 28,
+            "providerId": 97,
+            "name": "Kevin Durant",
+            "fetchedAt": "2026-12-02T06:59:19.252Z"
+          },
+          {
+            "gameId": 1618942,
+            "teamId": 28,
+            "providerId": 98,
+            "name": "Jabari Smith Jr.",
+            "fetchedAt": "2026-12-02T06:59:19.252Z"
+          },
+          {
+            "gameId": 1618942,
+            "teamId": 28,
+            "providerId": 108,
+            "name": "Alperen Sengun",
+            "fetchedAt": "2026-12-02T06:59:19.252Z"
+          },
+          {
+            "gameId": 1618942,
+            "teamId": 28,
+            "providerId": 104,
+            "name": "Marcus Smart",
+            "fetchedAt": "2026-12-02T06:59:19.252Z"
+          },
+          {
+            "gameId": 1618942,
+            "teamId": 28,
+            "providerId": 101,
+            "name": "Amen Thompson",
+            "fetchedAt": "2026-12-02T06:59:19.252Z"
+          },
+          {
+            "gameId": 1618942,
+            "teamId": 28,
+            "providerId": 102,
+            "name": "Tari Eason",
+            "fetchedAt": "2026-12-02T06:59:19.252Z"
+          },
+          {
+            "gameId": 1618942,
+            "teamId": 28,
+            "providerId": 448,
+            "name": "Steven Adams",
+            "fetchedAt": "2026-12-02T06:59:19.252Z"
+          },
+          {
+            "gameId": 1618942,
+            "teamId": 28,
+            "providerId": 105,
+            "name": "Bogdan Bogdanovic",
+            "fetchedAt": "2026-12-02T06:59:19.252Z"
+          },
+          {
+            "gameId": 1618942,
+            "teamId": 28,
+            "providerId": 109,
+            "name": "Reed Sheppard",
+            "fetchedAt": "2026-12-02T06:59:19.252Z"
+          },
+          {
+            "gameId": 1618942,
+            "teamId": 28,
+            "providerId": 106,
+            "name": "Jae'Sean Tate",
+            "fetchedAt": "2026-12-02T06:59:19.252Z"
+          },
+          {
+            "gameId": 1618942,
+            "teamId": 28,
+            "providerId": 107,
+            "name": "Isaiah Crawford",
+            "fetchedAt": "2026-12-02T06:59:19.252Z"
+          },
+          {
+            "gameId": 1618942,
+            "teamId": 28,
+            "providerId": 99,
+            "name": "Clint Capela",
+            "fetchedAt": "2026-12-02T06:59:19.252Z"
+          },
+          {
+            "gameId": 1618942,
+            "teamId": 28,
+            "providerId": 100,
+            "name": "Fred VanVleet",
+            "fetchedAt": "2026-12-02T06:59:19.252Z"
+          },
+          {
+            "gameId": 1618942,
+            "teamId": 28,
+            "providerId": 110,
+            "name": "Bruce Thornton",
+            "fetchedAt": "2026-12-02T06:59:19.252Z"
+          },
+          {
+            "gameId": 1618942,
+            "teamId": 34,
+            "providerId": 139,
+            "name": "Scottie Barnes",
+            "fetchedAt": "2026-12-02T06:59:19.252Z"
+          },
+          {
+            "gameId": 1618942,
+            "teamId": 34,
+            "providerId": 146,
+            "name": "Allen Graves",
+            "fetchedAt": "2026-12-02T06:59:19.252Z"
+          },
+          {
+            "gameId": 1618942,
+            "teamId": 34,
+            "providerId": 140,
+            "name": "Jakob Poeltl",
+            "fetchedAt": "2026-12-02T06:59:19.252Z"
+          },
+          {
+            "gameId": 1618942,
+            "teamId": 34,
+            "providerId": 141,
+            "name": "Immanuel Quickley",
+            "fetchedAt": "2026-12-02T06:59:19.252Z"
+          },
+          {
+            "gameId": 1618942,
+            "teamId": 34,
+            "providerId": 142,
+            "name": "Ja'Kobe Walter",
+            "fetchedAt": "2026-12-02T06:59:19.252Z"
+          },
+          {
+            "gameId": 1618942,
+            "teamId": 34,
+            "providerId": 148,
+            "name": "Kyle Anderson",
+            "fetchedAt": "2026-12-02T06:59:19.252Z"
+          },
+          {
+            "gameId": 1618942,
+            "teamId": 34,
+            "providerId": 143,
+            "name": "Trayce Jackson-Davis",
+            "fetchedAt": "2026-12-02T06:59:19.252Z"
+          },
+          {
+            "gameId": 1618942,
+            "teamId": 34,
+            "providerId": 144,
+            "name": "Jamison Battle",
+            "fetchedAt": "2026-12-02T06:59:19.252Z"
+          },
+          {
+            "gameId": 1618942,
+            "teamId": 34,
+            "providerId": 145,
+            "name": "Collin Murray-Boyles",
+            "fetchedAt": "2026-12-02T06:59:19.252Z"
+          },
+          {
+            "gameId": 1618942,
+            "teamId": 34,
+            "providerId": 147,
+            "name": "Jamal Shead",
+            "fetchedAt": "2026-12-02T06:59:19.252Z"
+          },
+          {
+            "gameId": 1618942,
+            "teamId": 34,
+            "providerId": 149,
+            "name": "Jaden Bradley",
+            "fetchedAt": "2026-12-02T06:59:19.252Z"
+          },
+          {
+            "gameId": 1618942,
+            "teamId": 34,
+            "providerId": 150,
+            "name": "Alijah Martin",
+            "fetchedAt": "2026-12-02T06:59:19.252Z"
+          }
+        ]
       },
       "classification": {
         "source": "https://ak-static.cms.nba.com/wp-content/uploads/sites/46/2026/08/2026-27-NBA-Regular-Season-Schedule-By-Date.pdf#page=6",
@@ -219091,7 +219276,7 @@
     "regularGamesSeen": 308,
     "verifiedRegularBoxScores": 304,
     "verifiedBoxScores": 304,
-    "sourceFailureGames": 2,
+    "sourceFailureGames": 3,
     "unmappedGames": 0,
     "unclassifiedGames": 3,
     "pendingGames": 4,
