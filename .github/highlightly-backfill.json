@@ -18900,7 +18900,7 @@
       ],
       "refreshIssue": {
         "code": "source-data-error",
-        "attemptedAt": "2026-12-02T06:59:19.252Z",
+        "attemptedAt": "2026-12-03T11:41:28.462Z",
         "preservedPreviousBoxScore": false,
         "sourceErrorCode": "counter-invalid",
         "identityObservations": [
@@ -18909,175 +18909,175 @@
             "teamId": 32,
             "providerId": 315,
             "name": "Domantas Sabonis",
-            "fetchedAt": "2026-12-02T06:59:19.252Z"
+            "fetchedAt": "2026-12-03T11:41:28.462Z"
           },
           {
             "gameId": 1615911,
             "teamId": 32,
             "providerId": 316,
             "name": "De'Andre Hunter",
-            "fetchedAt": "2026-12-02T06:59:19.252Z"
+            "fetchedAt": "2026-12-03T11:41:28.462Z"
           },
           {
             "gameId": 1615911,
             "teamId": 32,
             "providerId": 317,
             "name": "Precious Achiuwa",
-            "fetchedAt": "2026-12-02T06:59:19.252Z"
+            "fetchedAt": "2026-12-03T11:41:28.462Z"
           },
           {
             "gameId": 1615911,
             "teamId": 32,
             "providerId": 446,
             "name": "Keegan Murray",
-            "fetchedAt": "2026-12-02T06:59:19.252Z"
+            "fetchedAt": "2026-12-03T11:41:28.462Z"
           },
           {
             "gameId": 1615911,
             "teamId": 32,
             "providerId": 319,
             "name": "Darius Acuff Jr.",
-            "fetchedAt": "2026-12-02T06:59:19.252Z"
+            "fetchedAt": "2026-12-03T11:41:28.462Z"
           },
           {
             "gameId": 1615911,
             "teamId": 32,
             "providerId": 324,
             "name": "Leaky Black",
-            "fetchedAt": "2026-12-02T06:59:19.252Z"
+            "fetchedAt": "2026-12-03T11:41:28.462Z"
           },
           {
             "gameId": 1615911,
             "teamId": 32,
             "providerId": 320,
             "name": "Alex Karaban",
-            "fetchedAt": "2026-12-02T06:59:19.252Z"
+            "fetchedAt": "2026-12-03T11:41:28.462Z"
           },
           {
             "gameId": 1615911,
             "teamId": 32,
             "providerId": 532,
             "name": "Dylan Cardwell",
-            "fetchedAt": "2026-12-02T06:59:19.252Z"
+            "fetchedAt": "2026-12-03T11:41:28.462Z"
           },
           {
             "gameId": 1615911,
             "teamId": 32,
             "providerId": 672,
             "name": "Gabe Vincent",
-            "fetchedAt": "2026-12-02T06:59:19.252Z"
+            "fetchedAt": "2026-12-03T11:41:28.462Z"
           },
           {
             "gameId": 1615911,
             "teamId": 32,
             "providerId": 326,
             "name": "Daeqwon Plowden",
-            "fetchedAt": "2026-12-02T06:59:19.252Z"
+            "fetchedAt": "2026-12-03T11:41:28.462Z"
           },
           {
             "gameId": 1615911,
             "teamId": 32,
             "providerId": 323,
             "name": "Emanuel Sharp",
-            "fetchedAt": "2026-12-02T06:59:19.252Z"
+            "fetchedAt": "2026-12-03T11:41:28.462Z"
           },
           {
             "gameId": 1615911,
             "teamId": 32,
             "providerId": 654,
             "name": "Mason Plumlee",
-            "fetchedAt": "2026-12-02T06:59:19.252Z"
+            "fetchedAt": "2026-12-03T11:41:28.462Z"
           },
           {
             "gameId": 1615911,
             "teamId": 32,
             "providerId": 321,
             "name": "Malik Monk",
-            "fetchedAt": "2026-12-02T06:59:19.252Z"
+            "fetchedAt": "2026-12-03T11:41:28.462Z"
           },
           {
             "gameId": 1615911,
             "teamId": 64,
             "providerId": 303,
             "name": "Zion Williamson",
-            "fetchedAt": "2026-12-02T06:59:19.252Z"
+            "fetchedAt": "2026-12-03T11:41:28.462Z"
           },
           {
             "gameId": 1615911,
             "teamId": 64,
             "providerId": 307,
             "name": "Trendon Watford",
-            "fetchedAt": "2026-12-02T06:59:19.252Z"
+            "fetchedAt": "2026-12-03T11:41:28.462Z"
           },
           {
             "gameId": 1615911,
             "teamId": 64,
             "providerId": 313,
             "name": "DeAndre Jordan",
-            "fetchedAt": "2026-12-02T06:59:19.252Z"
+            "fetchedAt": "2026-12-03T11:41:28.462Z"
           },
           {
             "gameId": 1615911,
             "teamId": 64,
             "providerId": 310,
             "name": "Bryce McGowens",
-            "fetchedAt": "2026-12-02T06:59:19.252Z"
+            "fetchedAt": "2026-12-03T11:41:28.462Z"
           },
           {
             "gameId": 1615911,
             "teamId": 64,
             "providerId": 306,
             "name": "Jeremiah Fears",
-            "fetchedAt": "2026-12-02T06:59:19.252Z"
+            "fetchedAt": "2026-12-03T11:41:28.462Z"
           },
           {
             "gameId": 1615911,
             "teamId": 64,
             "providerId": 309,
             "name": "Saddiq Bey",
-            "fetchedAt": "2026-12-02T06:59:19.252Z"
+            "fetchedAt": "2026-12-03T11:41:28.462Z"
           },
           {
             "gameId": 1615911,
             "teamId": 64,
             "providerId": 305,
             "name": "Karlo Matkovic",
-            "fetchedAt": "2026-12-02T06:59:19.252Z"
+            "fetchedAt": "2026-12-03T11:41:28.462Z"
           },
           {
             "gameId": 1615911,
             "teamId": 64,
             "providerId": 308,
             "name": "Derik Queen",
-            "fetchedAt": "2026-12-02T06:59:19.252Z"
+            "fetchedAt": "2026-12-03T11:41:28.462Z"
           },
           {
             "gameId": 1615911,
             "teamId": 64,
             "providerId": 409,
             "name": "Jordan Poole",
-            "fetchedAt": "2026-12-02T06:59:19.252Z"
+            "fetchedAt": "2026-12-03T11:41:28.462Z"
           },
           {
             "gameId": 1615911,
             "teamId": 64,
             "providerId": 311,
             "name": "Bennedict Mathurin",
-            "fetchedAt": "2026-12-02T06:59:19.252Z"
+            "fetchedAt": "2026-12-03T11:41:28.462Z"
           },
           {
             "gameId": 1615911,
             "teamId": 64,
             "providerId": 514,
             "name": "Jaron Pierre Jr.",
-            "fetchedAt": "2026-12-02T06:59:19.252Z"
+            "fetchedAt": "2026-12-03T11:41:28.462Z"
           },
           {
             "gameId": 1615911,
             "teamId": 64,
             "providerId": 314,
             "name": "AJ Johnson",
-            "fetchedAt": "2026-12-02T06:59:19.252Z"
+            "fetchedAt": "2026-12-03T11:41:28.462Z"
           }
         ]
       },
