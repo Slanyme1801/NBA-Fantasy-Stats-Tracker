@@ -2853,6 +2853,9 @@
         },
         {
           "fetchedAt": "2026-12-03T11:43:34.384Z"
+        },
+        {
+          "fetchedAt": "2026-12-03T11:43:52.536Z"
         }
       ]
     },
@@ -2923,6 +2926,9 @@
         },
         {
           "fetchedAt": "2026-12-03T11:43:34.384Z"
+        },
+        {
+          "fetchedAt": "2026-12-03T11:43:52.536Z"
         }
       ]
     }
@@ -19209,202 +19215,13 @@
       "start": "2026-12-02T01:30:00.000Z",
       "status": "finished",
       "type": "regular",
-      "statsState": "missing",
+      "statsState": "available",
       "provider": "Highlightly",
       "finalScores": [
         119,
         114
       ],
-      "refreshIssue": {
-        "code": "source-data-error",
-        "attemptedAt": "2026-12-02T06:59:19.252Z",
-        "preservedPreviousBoxScore": false,
-        "sourceErrorCode": "counter-invalid",
-        "identityObservations": [
-          {
-            "gameId": 1618942,
-            "teamId": 28,
-            "providerId": 97,
-            "name": "Kevin Durant",
-            "fetchedAt": "2026-12-02T06:59:19.252Z"
-          },
-          {
-            "gameId": 1618942,
-            "teamId": 28,
-            "providerId": 98,
-            "name": "Jabari Smith Jr.",
-            "fetchedAt": "2026-12-02T06:59:19.252Z"
-          },
-          {
-            "gameId": 1618942,
-            "teamId": 28,
-            "providerId": 108,
-            "name": "Alperen Sengun",
-            "fetchedAt": "2026-12-02T06:59:19.252Z"
-          },
-          {
-            "gameId": 1618942,
-            "teamId": 28,
-            "providerId": 104,
-            "name": "Marcus Smart",
-            "fetchedAt": "2026-12-02T06:59:19.252Z"
-          },
-          {
-            "gameId": 1618942,
-            "teamId": 28,
-            "providerId": 101,
-            "name": "Amen Thompson",
-            "fetchedAt": "2026-12-02T06:59:19.252Z"
-          },
-          {
-            "gameId": 1618942,
-            "teamId": 28,
-            "providerId": 102,
-            "name": "Tari Eason",
-            "fetchedAt": "2026-12-02T06:59:19.252Z"
-          },
-          {
-            "gameId": 1618942,
-            "teamId": 28,
-            "providerId": 448,
-            "name": "Steven Adams",
-            "fetchedAt": "2026-12-02T06:59:19.252Z"
-          },
-          {
-            "gameId": 1618942,
-            "teamId": 28,
-            "providerId": 105,
-            "name": "Bogdan Bogdanovic",
-            "fetchedAt": "2026-12-02T06:59:19.252Z"
-          },
-          {
-            "gameId": 1618942,
-            "teamId": 28,
-            "providerId": 109,
-            "name": "Reed Sheppard",
-            "fetchedAt": "2026-12-02T06:59:19.252Z"
-          },
-          {
-            "gameId": 1618942,
-            "teamId": 28,
-            "providerId": 106,
-            "name": "Jae'Sean Tate",
-            "fetchedAt": "2026-12-02T06:59:19.252Z"
-          },
-          {
-            "gameId": 1618942,
-            "teamId": 28,
-            "providerId": 107,
-            "name": "Isaiah Crawford",
-            "fetchedAt": "2026-12-02T06:59:19.252Z"
-          },
-          {
-            "gameId": 1618942,
-            "teamId": 28,
-            "providerId": 99,
-            "name": "Clint Capela",
-            "fetchedAt": "2026-12-02T06:59:19.252Z"
-          },
-          {
-            "gameId": 1618942,
-            "teamId": 28,
-            "providerId": 100,
-            "name": "Fred VanVleet",
-            "fetchedAt": "2026-12-02T06:59:19.252Z"
-          },
-          {
-            "gameId": 1618942,
-            "teamId": 28,
-            "providerId": 110,
-            "name": "Bruce Thornton",
-            "fetchedAt": "2026-12-02T06:59:19.252Z"
-          },
-          {
-            "gameId": 1618942,
-            "teamId": 34,
-            "providerId": 139,
-            "name": "Scottie Barnes",
-            "fetchedAt": "2026-12-02T06:59:19.252Z"
-          },
-          {
-            "gameId": 1618942,
-            "teamId": 34,
-            "providerId": 146,
-            "name": "Allen Graves",
-            "fetchedAt": "2026-12-02T06:59:19.252Z"
-          },
-          {
-            "gameId": 1618942,
-            "teamId": 34,
-            "providerId": 140,
-            "name": "Jakob Poeltl",
-            "fetchedAt": "2026-12-02T06:59:19.252Z"
-          },
-          {
-            "gameId": 1618942,
-            "teamId": 34,
-            "providerId": 141,
-            "name": "Immanuel Quickley",
-            "fetchedAt": "2026-12-02T06:59:19.252Z"
-          },
-          {
-            "gameId": 1618942,
-            "teamId": 34,
-            "providerId": 142,
-            "name": "Ja'Kobe Walter",
-            "fetchedAt": "2026-12-02T06:59:19.252Z"
-          },
-          {
-            "gameId": 1618942,
-            "teamId": 34,
-            "providerId": 148,
-            "name": "Kyle Anderson",
-            "fetchedAt": "2026-12-02T06:59:19.252Z"
-          },
-          {
-            "gameId": 1618942,
-            "teamId": 34,
-            "providerId": 143,
-            "name": "Trayce Jackson-Davis",
-            "fetchedAt": "2026-12-02T06:59:19.252Z"
-          },
-          {
-            "gameId": 1618942,
-            "teamId": 34,
-            "providerId": 144,
-            "name": "Jamison Battle",
-            "fetchedAt": "2026-12-02T06:59:19.252Z"
-          },
-          {
-            "gameId": 1618942,
-            "teamId": 34,
-            "providerId": 145,
-            "name": "Collin Murray-Boyles",
-            "fetchedAt": "2026-12-02T06:59:19.252Z"
-          },
-          {
-            "gameId": 1618942,
-            "teamId": 34,
-            "providerId": 147,
-            "name": "Jamal Shead",
-            "fetchedAt": "2026-12-02T06:59:19.252Z"
-          },
-          {
-            "gameId": 1618942,
-            "teamId": 34,
-            "providerId": 149,
-            "name": "Jaden Bradley",
-            "fetchedAt": "2026-12-02T06:59:19.252Z"
-          },
-          {
-            "gameId": 1618942,
-            "teamId": 34,
-            "providerId": 150,
-            "name": "Alijah Martin",
-            "fetchedAt": "2026-12-02T06:59:19.252Z"
-          }
-        ]
-      },
+      "boxScoreCheckedAt": "2026-12-03T11:43:52.536Z",
       "classification": {
         "source": "https://ak-static.cms.nba.com/wp-content/uploads/sites/46/2026/08/2026-27-NBA-Regular-Season-Schedule-By-Date.pdf#page=6",
         "verifiedAt": "2026-11-10T21:43:29.194277Z"
@@ -226032,6 +225849,604 @@
       "provider": "Highlightly",
       "stats": null,
       "comment": null
+    },
+    {
+      "gameId": 1618942,
+      "playerKey": "highlightly:97",
+      "nbaId": null,
+      "providerId": 97,
+      "teamId": 28,
+      "participation": "played",
+      "seconds": 2340,
+      "minutesPrecision": "rounded-whole-minute",
+      "updatedAt": "2026-12-03T11:41:28.462Z",
+      "provider": "Highlightly",
+      "stats": {
+        "pts": 23,
+        "fgm": 7,
+        "fga": 10,
+        "fg3m": 3,
+        "fg3a": 6,
+        "ftm": 6,
+        "fta": 8,
+        "reb": 6,
+        "ast": 9,
+        "tov": 2,
+        "stl": 0,
+        "blk": 0
+      },
+      "comment": null
+    },
+    {
+      "gameId": 1618942,
+      "playerKey": "highlightly:98",
+      "nbaId": null,
+      "providerId": 98,
+      "teamId": 28,
+      "participation": "played",
+      "seconds": 1440,
+      "minutesPrecision": "rounded-whole-minute",
+      "updatedAt": "2026-12-03T11:41:28.462Z",
+      "provider": "Highlightly",
+      "stats": {
+        "pts": 14,
+        "fgm": 4,
+        "fga": 7,
+        "fg3m": 2,
+        "fg3a": 4,
+        "ftm": 4,
+        "fta": 4,
+        "reb": 4,
+        "ast": 0,
+        "tov": 2,
+        "stl": 1,
+        "blk": 1
+      },
+      "comment": null
+    },
+    {
+      "gameId": 1618942,
+      "playerKey": "highlightly:108",
+      "nbaId": null,
+      "providerId": 108,
+      "teamId": 28,
+      "participation": "played",
+      "seconds": 2340,
+      "minutesPrecision": "rounded-whole-minute",
+      "updatedAt": "2026-12-03T11:41:28.462Z",
+      "provider": "Highlightly",
+      "stats": {
+        "pts": 19,
+        "fgm": 7,
+        "fga": 15,
+        "fg3m": 0,
+        "fg3a": 2,
+        "ftm": 5,
+        "fta": 8,
+        "reb": 10,
+        "ast": 8,
+        "tov": 2,
+        "stl": 0,
+        "blk": 1
+      },
+      "comment": null
+    },
+    {
+      "gameId": 1618942,
+      "playerKey": "highlightly:104",
+      "nbaId": null,
+      "providerId": 104,
+      "teamId": 28,
+      "participation": "played",
+      "seconds": 1680,
+      "minutesPrecision": "rounded-whole-minute",
+      "updatedAt": "2026-12-03T11:41:28.462Z",
+      "provider": "Highlightly",
+      "stats": {
+        "pts": 11,
+        "fgm": 3,
+        "fga": 6,
+        "fg3m": 0,
+        "fg3a": 2,
+        "ftm": 5,
+        "fta": 6,
+        "reb": 2,
+        "ast": 4,
+        "tov": 8,
+        "stl": 0,
+        "blk": 1
+      },
+      "comment": null
+    },
+    {
+      "gameId": 1618942,
+      "playerKey": "highlightly:101",
+      "nbaId": null,
+      "providerId": 101,
+      "teamId": 28,
+      "participation": "played",
+      "seconds": 2160,
+      "minutesPrecision": "rounded-whole-minute",
+      "updatedAt": "2026-12-03T11:41:28.462Z",
+      "provider": "Highlightly",
+      "stats": {
+        "pts": 18,
+        "fgm": 7,
+        "fga": 11,
+        "fg3m": 1,
+        "fg3a": 1,
+        "ftm": 3,
+        "fta": 5,
+        "reb": 2,
+        "ast": 1,
+        "tov": 4,
+        "stl": 2,
+        "blk": 0
+      },
+      "comment": null
+    },
+    {
+      "gameId": 1618942,
+      "playerKey": "highlightly:102",
+      "nbaId": null,
+      "providerId": 102,
+      "teamId": 28,
+      "participation": "played",
+      "seconds": 1560,
+      "minutesPrecision": "rounded-whole-minute",
+      "updatedAt": "2026-12-03T11:41:28.462Z",
+      "provider": "Highlightly",
+      "stats": {
+        "pts": 13,
+        "fgm": 6,
+        "fga": 8,
+        "fg3m": 0,
+        "fg3a": 2,
+        "ftm": 1,
+        "fta": 1,
+        "reb": 11,
+        "ast": 3,
+        "tov": 1,
+        "stl": 1,
+        "blk": 1
+      },
+      "comment": null
+    },
+    {
+      "gameId": 1618942,
+      "playerKey": "highlightly:448",
+      "nbaId": null,
+      "providerId": 448,
+      "teamId": 28,
+      "participation": "played",
+      "seconds": 960,
+      "minutesPrecision": "rounded-whole-minute",
+      "updatedAt": "2026-12-03T11:41:28.462Z",
+      "provider": "Highlightly",
+      "stats": {
+        "pts": 1,
+        "fgm": 0,
+        "fga": 1,
+        "fg3m": 0,
+        "fg3a": 0,
+        "ftm": 1,
+        "fta": 2,
+        "reb": 3,
+        "ast": 1,
+        "tov": 0,
+        "stl": 0,
+        "blk": 0
+      },
+      "comment": null
+    },
+    {
+      "gameId": 1618942,
+      "playerKey": "highlightly:105",
+      "nbaId": null,
+      "providerId": 105,
+      "teamId": 28,
+      "participation": "played",
+      "seconds": 720,
+      "minutesPrecision": "rounded-whole-minute",
+      "updatedAt": "2026-12-03T11:41:28.462Z",
+      "provider": "Highlightly",
+      "stats": {
+        "pts": 8,
+        "fgm": 3,
+        "fga": 6,
+        "fg3m": 2,
+        "fg3a": 4,
+        "ftm": 0,
+        "fta": 0,
+        "reb": 1,
+        "ast": 0,
+        "tov": 2,
+        "stl": 2,
+        "blk": 0
+      },
+      "comment": null
+    },
+    {
+      "gameId": 1618942,
+      "playerKey": "highlightly:109",
+      "nbaId": null,
+      "providerId": 109,
+      "teamId": 28,
+      "participation": "played",
+      "seconds": 1260,
+      "minutesPrecision": "rounded-whole-minute",
+      "updatedAt": "2026-12-03T11:41:28.462Z",
+      "provider": "Highlightly",
+      "stats": {
+        "pts": 12,
+        "fgm": 3,
+        "fga": 4,
+        "fg3m": 2,
+        "fg3a": 2,
+        "ftm": 4,
+        "fta": 5,
+        "reb": 1,
+        "ast": 1,
+        "tov": 2,
+        "stl": 2,
+        "blk": 0
+      },
+      "comment": null
+    },
+    {
+      "gameId": 1618942,
+      "playerKey": "highlightly:106",
+      "nbaId": null,
+      "providerId": 106,
+      "teamId": 28,
+      "participation": "missing",
+      "seconds": null,
+      "minutesPrecision": "rounded-whole-minute",
+      "updatedAt": "2026-12-03T11:41:28.462Z",
+      "provider": "Highlightly",
+      "stats": null,
+      "comment": null
+    },
+    {
+      "gameId": 1618942,
+      "playerKey": "highlightly:107",
+      "nbaId": null,
+      "providerId": 107,
+      "teamId": 28,
+      "participation": "missing",
+      "seconds": null,
+      "minutesPrecision": "rounded-whole-minute",
+      "updatedAt": "2026-12-03T11:41:28.462Z",
+      "provider": "Highlightly",
+      "stats": null,
+      "comment": null
+    },
+    {
+      "gameId": 1618942,
+      "playerKey": "highlightly:99",
+      "nbaId": null,
+      "providerId": 99,
+      "teamId": 28,
+      "participation": "missing",
+      "seconds": null,
+      "minutesPrecision": "rounded-whole-minute",
+      "updatedAt": "2026-12-03T11:41:28.462Z",
+      "provider": "Highlightly",
+      "stats": null,
+      "comment": null
+    },
+    {
+      "gameId": 1618942,
+      "playerKey": "highlightly:100",
+      "nbaId": null,
+      "providerId": 100,
+      "teamId": 28,
+      "participation": "missing",
+      "seconds": null,
+      "minutesPrecision": "rounded-whole-minute",
+      "updatedAt": "2026-12-03T11:41:28.462Z",
+      "provider": "Highlightly",
+      "stats": null,
+      "comment": null
+    },
+    {
+      "gameId": 1618942,
+      "playerKey": "highlightly:110",
+      "nbaId": null,
+      "providerId": 110,
+      "teamId": 28,
+      "participation": "missing",
+      "seconds": null,
+      "minutesPrecision": "rounded-whole-minute",
+      "updatedAt": "2026-12-03T11:41:28.462Z",
+      "provider": "Highlightly",
+      "stats": null,
+      "comment": null
+    },
+    {
+      "gameId": 1618942,
+      "playerKey": "highlightly:139",
+      "nbaId": null,
+      "providerId": 139,
+      "teamId": 34,
+      "participation": "played",
+      "seconds": 2280,
+      "minutesPrecision": "rounded-whole-minute",
+      "updatedAt": "2026-12-03T11:41:28.462Z",
+      "provider": "Highlightly",
+      "stats": {
+        "pts": 39,
+        "fgm": 17,
+        "fga": 32,
+        "fg3m": 2,
+        "fg3a": 6,
+        "ftm": 3,
+        "fta": 3,
+        "reb": 4,
+        "ast": 9,
+        "tov": 5,
+        "stl": 3,
+        "blk": 1
+      },
+      "comment": null
+    },
+    {
+      "gameId": 1618942,
+      "playerKey": "highlightly:146",
+      "nbaId": null,
+      "providerId": 146,
+      "teamId": 34,
+      "participation": "played",
+      "seconds": 1740,
+      "minutesPrecision": "rounded-whole-minute",
+      "updatedAt": "2026-12-03T11:41:28.462Z",
+      "provider": "Highlightly",
+      "stats": {
+        "pts": 12,
+        "fgm": 5,
+        "fga": 8,
+        "fg3m": 2,
+        "fg3a": 4,
+        "ftm": 0,
+        "fta": 2,
+        "reb": 7,
+        "ast": 0,
+        "tov": 1,
+        "stl": 2,
+        "blk": 0
+      },
+      "comment": null
+    },
+    {
+      "gameId": 1618942,
+      "playerKey": "highlightly:140",
+      "nbaId": null,
+      "providerId": 140,
+      "teamId": 34,
+      "participation": "played",
+      "seconds": 1680,
+      "minutesPrecision": "rounded-whole-minute",
+      "updatedAt": "2026-12-03T11:41:28.462Z",
+      "provider": "Highlightly",
+      "stats": {
+        "pts": 11,
+        "fgm": 5,
+        "fga": 9,
+        "fg3m": 0,
+        "fg3a": 0,
+        "ftm": 1,
+        "fta": 2,
+        "reb": 8,
+        "ast": 2,
+        "tov": 4,
+        "stl": 0,
+        "blk": 1
+      },
+      "comment": null
+    },
+    {
+      "gameId": 1618942,
+      "playerKey": "highlightly:141",
+      "nbaId": null,
+      "providerId": 141,
+      "teamId": 34,
+      "participation": "played",
+      "seconds": 1980,
+      "minutesPrecision": "rounded-whole-minute",
+      "updatedAt": "2026-12-03T11:41:28.462Z",
+      "provider": "Highlightly",
+      "stats": {
+        "pts": 15,
+        "fgm": 6,
+        "fga": 14,
+        "fg3m": 3,
+        "fg3a": 6,
+        "ftm": 0,
+        "fta": 0,
+        "reb": 3,
+        "ast": 9,
+        "tov": 2,
+        "stl": 1,
+        "blk": 0
+      },
+      "comment": null
+    },
+    {
+      "gameId": 1618942,
+      "playerKey": "highlightly:142",
+      "nbaId": null,
+      "providerId": 142,
+      "teamId": 34,
+      "participation": "played",
+      "seconds": 2040,
+      "minutesPrecision": "rounded-whole-minute",
+      "updatedAt": "2026-12-03T11:41:28.462Z",
+      "provider": "Highlightly",
+      "stats": {
+        "pts": 12,
+        "fgm": 5,
+        "fga": 8,
+        "fg3m": 1,
+        "fg3a": 2,
+        "ftm": 1,
+        "fta": 2,
+        "reb": 2,
+        "ast": 1,
+        "tov": 1,
+        "stl": 2,
+        "blk": 0
+      },
+      "comment": null
+    },
+    {
+      "gameId": 1618942,
+      "playerKey": "highlightly:143",
+      "nbaId": null,
+      "providerId": 143,
+      "teamId": 34,
+      "participation": "played",
+      "seconds": 600,
+      "minutesPrecision": "rounded-whole-minute",
+      "updatedAt": "2026-12-03T11:41:28.462Z",
+      "provider": "Highlightly",
+      "stats": {
+        "pts": 3,
+        "fgm": 1,
+        "fga": 1,
+        "fg3m": 0,
+        "fg3a": 0,
+        "ftm": 1,
+        "fta": 2,
+        "reb": 3,
+        "ast": 1,
+        "tov": 1,
+        "stl": 0,
+        "blk": 1
+      },
+      "comment": null
+    },
+    {
+      "gameId": 1618942,
+      "playerKey": "highlightly:144",
+      "nbaId": null,
+      "providerId": 144,
+      "teamId": 34,
+      "participation": "played",
+      "seconds": 1440,
+      "minutesPrecision": "rounded-whole-minute",
+      "updatedAt": "2026-12-03T11:41:28.462Z",
+      "provider": "Highlightly",
+      "stats": {
+        "pts": 6,
+        "fgm": 2,
+        "fga": 5,
+        "fg3m": 1,
+        "fg3a": 4,
+        "ftm": 1,
+        "fta": 1,
+        "reb": 4,
+        "ast": 0,
+        "tov": 0,
+        "stl": 0,
+        "blk": 0
+      },
+      "comment": null
+    },
+    {
+      "gameId": 1618942,
+      "playerKey": "highlightly:145",
+      "nbaId": null,
+      "providerId": 145,
+      "teamId": 34,
+      "participation": "played",
+      "seconds": 1500,
+      "minutesPrecision": "rounded-whole-minute",
+      "updatedAt": "2026-12-03T11:41:28.462Z",
+      "provider": "Highlightly",
+      "stats": {
+        "pts": 6,
+        "fgm": 2,
+        "fga": 8,
+        "fg3m": 0,
+        "fg3a": 1,
+        "ftm": 2,
+        "fta": 2,
+        "reb": 5,
+        "ast": 1,
+        "tov": 1,
+        "stl": 4,
+        "blk": 1
+      },
+      "comment": null
+    },
+    {
+      "gameId": 1618942,
+      "playerKey": "highlightly:147",
+      "nbaId": null,
+      "providerId": 147,
+      "teamId": 34,
+      "participation": "played",
+      "seconds": 1140,
+      "minutesPrecision": "rounded-whole-minute",
+      "updatedAt": "2026-12-03T11:41:28.462Z",
+      "provider": "Highlightly",
+      "stats": {
+        "pts": 10,
+        "fgm": 4,
+        "fga": 9,
+        "fg3m": 2,
+        "fg3a": 3,
+        "ftm": 0,
+        "fta": 0,
+        "reb": 0,
+        "ast": 3,
+        "tov": 1,
+        "stl": 1,
+        "blk": 1
+      },
+      "comment": null
+    },
+    {
+      "gameId": 1618942,
+      "playerKey": "highlightly:148",
+      "nbaId": null,
+      "providerId": 148,
+      "teamId": 34,
+      "participation": "missing",
+      "seconds": null,
+      "minutesPrecision": "rounded-whole-minute",
+      "updatedAt": "2026-12-03T11:41:28.462Z",
+      "provider": "Highlightly",
+      "stats": null,
+      "comment": null
+    },
+    {
+      "gameId": 1618942,
+      "playerKey": "highlightly:149",
+      "nbaId": null,
+      "providerId": 149,
+      "teamId": 34,
+      "participation": "missing",
+      "seconds": null,
+      "minutesPrecision": "rounded-whole-minute",
+      "updatedAt": "2026-12-03T11:41:28.462Z",
+      "provider": "Highlightly",
+      "stats": null,
+      "comment": null
+    },
+    {
+      "gameId": 1618942,
+      "playerKey": "highlightly:150",
+      "nbaId": null,
+      "providerId": 150,
+      "teamId": 34,
+      "participation": "missing",
+      "seconds": null,
+      "minutesPrecision": "rounded-whole-minute",
+      "updatedAt": "2026-12-03T11:41:28.462Z",
+      "provider": "Highlightly",
+      "stats": null,
+      "comment": null
     }
   ],
   "positions": {
@@ -226045,12 +226460,12 @@
     "completedGamesSeen": 322,
     "outsideDateScopeFinished": 55,
     "regularGamesSeen": 317,
-    "verifiedRegularBoxScores": 314,
-    "verifiedBoxScores": 314,
-    "sourceFailureGames": 3,
+    "verifiedRegularBoxScores": 315,
+    "verifiedBoxScores": 315,
+    "sourceFailureGames": 2,
     "unmappedGames": 0,
     "unclassifiedGames": 5,
-    "pendingGames": 3,
+    "pendingGames": 2,
     "inventoryTotal": 595,
     "inventoryComplete": true,
     "inventoryDayUTC": "2026-12-03",
