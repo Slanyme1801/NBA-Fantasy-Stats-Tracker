@@ -1,9 +1,9 @@
 {
   "version": 1,
   "provider": "Highlightly",
-  "dayUTC": "2026-12-03",
+  "dayUTC": "2026-12-04",
   "reservedRequests": 90,
-  "runId": "47098262459",
-  "reservedAt": "2026-12-03T11:41:25.604Z",
+  "runId": "47299789901",
+  "reservedAt": "2026-12-04T08:42:16.550Z",
   "status": "reserved-before-network"
 }
