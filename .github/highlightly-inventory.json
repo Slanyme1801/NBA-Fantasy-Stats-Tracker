@@ -3,7 +3,7 @@
   "provider": "Highlightly",
   "season": "2026-27",
   "dayUTC": "2026-12-06",
-  "offset": 200,
+  "offset": 300,
   "total": 624,
   "seenIds": [
     1976410,
@@ -205,8 +205,1489 @@
     1754916,
     1754915,
     1754914,
-    1754913
+    1754913,
+    1746311,
+    1746310,
+    1746309,
+    1746308,
+    1746307,
+    1746306,
+    1724706,
+    1724705,
+    1724704,
+    1724703,
+    1724702,
+    1724701,
+    1724700,
+    1724699,
+    1913930,
+    1913929,
+    1913928,
+    1913927,
+    1913926,
+    1976191,
+    1913925,
+    1913924,
+    1913923,
+    1976187,
+    1913922,
+    1913921,
+    1913920,
+    1976183,
+    1976182,
+    1913919,
+    1913918,
+    1913917,
+    1913916,
+    1913915,
+    1913914,
+    1913913,
+    1913912,
+    1913911,
+    1913910,
+    1913909,
+    1913908,
+    1913907,
+    1913906,
+    1913905,
+    1625982,
+    1625980,
+    1625979,
+    1623005,
+    1623004,
+    1625981,
+    1625978,
+    1623003,
+    1623002,
+    1623001,
+    1623000,
+    1622999,
+    1622998,
+    1622997,
+    1618944,
+    1618945,
+    1618943,
+    1618942,
+    1618941,
+    1618940,
+    1618939,
+    1618938,
+    1615911,
+    1615910,
+    1615909,
+    1615908,
+    1615907,
+    1615906,
+    1615905,
+    1608303,
+    1608302,
+    1608301,
+    1608300,
+    1608299,
+    1608298,
+    1608296,
+    1608295,
+    1608294,
+    1608297,
+    1605666,
+    1605665,
+    1605664,
+    1605663,
+    1605662,
+    1599951,
+    1599950,
+    1599949,
+    1599948,
+    1599947,
+    1599946,
+    1599945,
+    1599944,
+    1599943,
+    1599942,
+    1599941,
+    1589810
   ],
   "complete": false,
-  "games": []
+  "games": [
+    {
+      "id": 1913908,
+      "season": "2026-27",
+      "league": "standard",
+      "start": "2026-12-06T03:00:00.000Z",
+      "status": "finished",
+      "type": "unknown",
+      "statsState": "not-fetched",
+      "provider": "Highlightly",
+      "finalScores": [
+        88,
+        102
+      ],
+      "classification": null,
+      "home": {
+        "id": 31,
+        "code": "POR"
+      },
+      "away": {
+        "id": 42,
+        "code": "MEM"
+      }
+    },
+    {
+      "id": 1913907,
+      "season": "2026-27",
+      "league": "standard",
+      "start": "2026-12-06T00:30:00.000Z",
+      "status": "finished",
+      "type": "unknown",
+      "statsState": "not-fetched",
+      "provider": "Highlightly",
+      "finalScores": [
+        103,
+        117
+      ],
+      "classification": null,
+      "home": {
+        "id": 25,
+        "code": "DET"
+      },
+      "away": {
+        "id": 2,
+        "code": "BOS"
+      }
+    },
+    {
+      "id": 1913906,
+      "season": "2026-27",
+      "league": "standard",
+      "start": "2026-12-05T02:30:00.000Z",
+      "status": "finished",
+      "type": "unknown",
+      "statsState": "not-fetched",
+      "provider": "Highlightly",
+      "finalScores": [
+        122,
+        129
+      ],
+      "classification": null,
+      "home": {
+        "id": 40,
+        "code": "DAL"
+      },
+      "away": {
+        "id": 37,
+        "code": "SA"
+      }
+    },
+    {
+      "id": 1913905,
+      "season": "2026-27",
+      "league": "standard",
+      "start": "2026-12-05T00:00:00.000Z",
+      "status": "finished",
+      "type": "unknown",
+      "statsState": "not-fetched",
+      "provider": "Highlightly",
+      "finalScores": [
+        107,
+        98
+      ],
+      "classification": null,
+      "home": {
+        "id": 23,
+        "code": "ATL"
+      },
+      "away": {
+        "id": 71,
+        "code": "PHI"
+      }
+    },
+    {
+      "id": 1625982,
+      "season": "2026-27",
+      "league": "standard",
+      "start": "2026-12-04T03:00:00.000Z",
+      "status": "finished",
+      "type": "unknown",
+      "statsState": "not-fetched",
+      "provider": "Highlightly",
+      "finalScores": [
+        118,
+        109
+      ],
+      "classification": null,
+      "home": {
+        "id": 31,
+        "code": "POR"
+      },
+      "away": {
+        "id": 45,
+        "code": "UTAH"
+      }
+    },
+    {
+      "id": 1625980,
+      "season": "2026-27",
+      "league": "standard",
+      "start": "2026-12-04T01:00:00.000Z",
+      "status": "finished",
+      "type": "unknown",
+      "statsState": "not-fetched",
+      "provider": "Highlightly",
+      "finalScores": [
+        104,
+        116
+      ],
+      "classification": null,
+      "home": {
+        "id": 27,
+        "code": "CHI"
+      },
+      "away": {
+        "id": 35,
+        "code": "CLE"
+      }
+    },
+    {
+      "id": 1625979,
+      "season": "2026-27",
+      "league": "standard",
+      "start": "2026-12-04T00:30:00.000Z",
+      "status": "finished",
+      "type": "unknown",
+      "statsState": "not-fetched",
+      "provider": "Highlightly",
+      "finalScores": [
+        125,
+        121
+      ],
+      "classification": null,
+      "home": {
+        "id": 1,
+        "code": "MIA"
+      },
+      "away": {
+        "id": 50,
+        "code": "WSH"
+      }
+    },
+    {
+      "id": 1623005,
+      "season": "2026-27",
+      "league": "standard",
+      "start": "2026-12-03T03:30:00.000Z",
+      "status": "finished",
+      "type": "unknown",
+      "statsState": "not-fetched",
+      "provider": "Highlightly",
+      "finalScores": [
+        122,
+        124
+      ],
+      "classification": null,
+      "home": {
+        "id": 30,
+        "code": "LAC"
+      },
+      "away": {
+        "id": 41,
+        "code": "MIN"
+      }
+    },
+    {
+      "id": 1623004,
+      "season": "2026-27",
+      "league": "standard",
+      "start": "2026-12-03T02:00:00.000Z",
+      "status": "finished",
+      "type": "unknown",
+      "statsState": "not-fetched",
+      "provider": "Highlightly",
+      "finalScores": [
+        116,
+        101
+      ],
+      "classification": null,
+      "home": {
+        "id": 46,
+        "code": "PHX"
+      },
+      "away": {
+        "id": 32,
+        "code": "SAC"
+      }
+    },
+    {
+      "id": 1625981,
+      "season": "2026-27",
+      "league": "standard",
+      "start": "2026-12-03T01:00:00.000Z",
+      "status": "finished",
+      "type": "unknown",
+      "statsState": "not-fetched",
+      "provider": "Highlightly",
+      "finalScores": [
+        120,
+        109
+      ],
+      "classification": null,
+      "home": {
+        "id": 37,
+        "code": "SA"
+      },
+      "away": {
+        "id": 34,
+        "code": "TOR"
+      }
+    },
+    {
+      "id": 1625978,
+      "season": "2026-27",
+      "league": "standard",
+      "start": "2026-12-03T01:00:00.000Z",
+      "status": "finished",
+      "type": "unknown",
+      "statsState": "not-fetched",
+      "provider": "Highlightly",
+      "finalScores": [
+        119,
+        127
+      ],
+      "classification": null,
+      "home": {
+        "id": 23,
+        "code": "ATL"
+      },
+      "away": {
+        "id": 36,
+        "code": "IND"
+      }
+    },
+    {
+      "id": 1623003,
+      "season": "2026-27",
+      "league": "standard",
+      "start": "2026-12-03T01:00:00.000Z",
+      "status": "finished",
+      "type": "unknown",
+      "statsState": "not-fetched",
+      "provider": "Highlightly",
+      "finalScores": [
+        111,
+        119
+      ],
+      "classification": null,
+      "home": {
+        "id": 38,
+        "code": "OKC"
+      },
+      "away": {
+        "id": 49,
+        "code": "BKN"
+      }
+    },
+    {
+      "id": 1623002,
+      "season": "2026-27",
+      "league": "standard",
+      "start": "2026-12-03T01:00:00.000Z",
+      "status": "finished",
+      "type": "unknown",
+      "statsState": "not-fetched",
+      "provider": "Highlightly",
+      "finalScores": [
+        123,
+        129
+      ],
+      "classification": null,
+      "home": {
+        "id": 64,
+        "code": "NO"
+      },
+      "away": {
+        "id": 4,
+        "code": "LAL"
+      }
+    },
+    {
+      "id": 1623001,
+      "season": "2026-27",
+      "league": "standard",
+      "start": "2026-12-03T01:00:00.000Z",
+      "status": "finished",
+      "type": "unknown",
+      "statsState": "not-fetched",
+      "provider": "Highlightly",
+      "finalScores": [
+        114,
+        103
+      ],
+      "classification": null,
+      "home": {
+        "id": 39,
+        "code": "MIL"
+      },
+      "away": {
+        "id": 26,
+        "code": "NY"
+      }
+    },
+    {
+      "id": 1623000,
+      "season": "2026-27",
+      "league": "standard",
+      "start": "2026-12-03T01:00:00.000Z",
+      "status": "finished",
+      "type": "unknown",
+      "statsState": "not-fetched",
+      "provider": "Highlightly",
+      "finalScores": [
+        96,
+        104
+      ],
+      "classification": null,
+      "home": {
+        "id": 40,
+        "code": "DAL"
+      },
+      "away": {
+        "id": 24,
+        "code": "ORL"
+      }
+    },
+    {
+      "id": 1622999,
+      "season": "2026-27",
+      "league": "standard",
+      "start": "2026-12-03T00:30:00.000Z",
+      "status": "finished",
+      "type": "unknown",
+      "statsState": "not-fetched",
+      "provider": "Highlightly",
+      "finalScores": [
+        105,
+        99
+      ],
+      "classification": null,
+      "home": {
+        "id": 2,
+        "code": "BOS"
+      },
+      "away": {
+        "id": 33,
+        "code": "CHA"
+      }
+    },
+    {
+      "id": 1622998,
+      "season": "2026-27",
+      "league": "standard",
+      "start": "2026-12-03T00:00:00.000Z",
+      "status": "finished",
+      "type": "unknown",
+      "statsState": "not-fetched",
+      "provider": "Highlightly",
+      "finalScores": [
+        119,
+        103
+      ],
+      "classification": null,
+      "home": {
+        "id": 71,
+        "code": "PHI"
+      },
+      "away": {
+        "id": 3,
+        "code": "DEN"
+      }
+    },
+    {
+      "id": 1622997,
+      "season": "2026-27",
+      "league": "standard",
+      "start": "2026-12-03T00:00:00.000Z",
+      "status": "finished",
+      "type": "unknown",
+      "statsState": "not-fetched",
+      "provider": "Highlightly",
+      "finalScores": [
+        97,
+        89
+      ],
+      "classification": null,
+      "home": {
+        "id": 25,
+        "code": "DET"
+      },
+      "away": {
+        "id": 42,
+        "code": "MEM"
+      }
+    },
+    {
+      "id": 1618944,
+      "season": "2026-27",
+      "league": "standard",
+      "start": "2026-12-02T04:00:00.000Z",
+      "status": "finished",
+      "type": "unknown",
+      "statsState": "not-fetched",
+      "provider": "Highlightly",
+      "finalScores": [
+        104,
+        113
+      ],
+      "classification": null,
+      "home": {
+        "id": 31,
+        "code": "POR"
+      },
+      "away": {
+        "id": 41,
+        "code": "MIN"
+      }
+    },
+    {
+      "id": 1618945,
+      "season": "2026-27",
+      "league": "standard",
+      "start": "2026-12-02T03:00:00.000Z",
+      "status": "finished",
+      "type": "unknown",
+      "statsState": "not-fetched",
+      "provider": "Highlightly",
+      "finalScores": [
+        110,
+        114
+      ],
+      "classification": null,
+      "home": {
+        "id": 43,
+        "code": "GS"
+      },
+      "away": {
+        "id": 45,
+        "code": "UTAH"
+      }
+    },
+    {
+      "id": 1618943,
+      "season": "2026-27",
+      "league": "standard",
+      "start": "2026-12-02T02:00:00.000Z",
+      "status": "finished",
+      "type": "unknown",
+      "statsState": "not-fetched",
+      "provider": "Highlightly",
+      "finalScores": [
+        94,
+        104
+      ],
+      "classification": null,
+      "home": {
+        "id": 46,
+        "code": "PHX"
+      },
+      "away": {
+        "id": 30,
+        "code": "LAC"
+      }
+    },
+    {
+      "id": 1618942,
+      "season": "2026-27",
+      "league": "standard",
+      "start": "2026-12-02T01:30:00.000Z",
+      "status": "finished",
+      "type": "unknown",
+      "statsState": "not-fetched",
+      "provider": "Highlightly",
+      "finalScores": [
+        119,
+        114
+      ],
+      "classification": null,
+      "home": {
+        "id": 28,
+        "code": "HOU"
+      },
+      "away": {
+        "id": 34,
+        "code": "TOR"
+      }
+    },
+    {
+      "id": 1618941,
+      "season": "2026-27",
+      "league": "standard",
+      "start": "2026-12-02T01:00:00.000Z",
+      "status": "finished",
+      "type": "unknown",
+      "statsState": "not-fetched",
+      "provider": "Highlightly",
+      "finalScores": [
+        123,
+        117
+      ],
+      "classification": null,
+      "home": {
+        "id": 27,
+        "code": "CHI"
+      },
+      "away": {
+        "id": 26,
+        "code": "NY"
+      }
+    },
+    {
+      "id": 1618940,
+      "season": "2026-27",
+      "league": "standard",
+      "start": "2026-12-02T00:30:00.000Z",
+      "status": "finished",
+      "type": "unknown",
+      "statsState": "not-fetched",
+      "provider": "Highlightly",
+      "finalScores": [
+        105,
+        100
+      ],
+      "classification": null,
+      "home": {
+        "id": 1,
+        "code": "MIA"
+      },
+      "away": {
+        "id": 23,
+        "code": "ATL"
+      }
+    },
+    {
+      "id": 1618939,
+      "season": "2026-27",
+      "league": "standard",
+      "start": "2026-12-02T00:00:00.000Z",
+      "status": "finished",
+      "type": "unknown",
+      "statsState": "not-fetched",
+      "provider": "Highlightly",
+      "finalScores": [
+        103,
+        97
+      ],
+      "classification": null,
+      "home": {
+        "id": 71,
+        "code": "PHI"
+      },
+      "away": {
+        "id": 42,
+        "code": "MEM"
+      }
+    },
+    {
+      "id": 1618938,
+      "season": "2026-27",
+      "league": "standard",
+      "start": "2026-12-02T00:00:00.000Z",
+      "status": "finished",
+      "type": "unknown",
+      "statsState": "not-fetched",
+      "provider": "Highlightly",
+      "finalScores": [
+        107,
+        124
+      ],
+      "classification": null,
+      "home": {
+        "id": 35,
+        "code": "CLE"
+      },
+      "away": {
+        "id": 36,
+        "code": "IND"
+      }
+    },
+    {
+      "id": 1615911,
+      "season": "2026-27",
+      "league": "standard",
+      "start": "2026-12-01T03:00:00.000Z",
+      "status": "finished",
+      "type": "unknown",
+      "statsState": "not-fetched",
+      "provider": "Highlightly",
+      "finalScores": [
+        105,
+        113
+      ],
+      "classification": null,
+      "home": {
+        "id": 32,
+        "code": "SAC"
+      },
+      "away": {
+        "id": 64,
+        "code": "NO"
+      }
+    },
+    {
+      "id": 1615910,
+      "season": "2026-27",
+      "league": "standard",
+      "start": "2026-12-01T01:00:00.000Z",
+      "status": "finished",
+      "type": "unknown",
+      "statsState": "not-fetched",
+      "provider": "Highlightly",
+      "finalScores": [
+        132,
+        125
+      ],
+      "classification": null,
+      "home": {
+        "id": 39,
+        "code": "MIL"
+      },
+      "away": {
+        "id": 37,
+        "code": "SA"
+      }
+    },
+    {
+      "id": 1615909,
+      "season": "2026-27",
+      "league": "standard",
+      "start": "2026-12-01T01:00:00.000Z",
+      "status": "finished",
+      "type": "unknown",
+      "statsState": "not-fetched",
+      "provider": "Highlightly",
+      "finalScores": [
+        101,
+        125
+      ],
+      "classification": null,
+      "home": {
+        "id": 40,
+        "code": "DAL"
+      },
+      "away": {
+        "id": 2,
+        "code": "BOS"
+      }
+    },
+    {
+      "id": 1615908,
+      "season": "2026-27",
+      "league": "standard",
+      "start": "2026-12-01T00:30:00.000Z",
+      "status": "finished",
+      "type": "unknown",
+      "statsState": "not-fetched",
+      "provider": "Highlightly",
+      "finalScores": [
+        110,
+        105
+      ],
+      "classification": null,
+      "home": {
+        "id": 28,
+        "code": "HOU"
+      },
+      "away": {
+        "id": 4,
+        "code": "LAL"
+      }
+    },
+    {
+      "id": 1615907,
+      "season": "2026-27",
+      "league": "standard",
+      "start": "2026-12-01T00:30:00.000Z",
+      "status": "finished",
+      "type": "unknown",
+      "statsState": "not-fetched",
+      "provider": "Highlightly",
+      "finalScores": [
+        101,
+        109
+      ],
+      "classification": null,
+      "home": {
+        "id": 49,
+        "code": "BKN"
+      },
+      "away": {
+        "id": 38,
+        "code": "OKC"
+      }
+    },
+    {
+      "id": 1615906,
+      "season": "2026-27",
+      "league": "standard",
+      "start": "2026-12-01T00:00:00.000Z",
+      "status": "finished",
+      "type": "unknown",
+      "statsState": "not-fetched",
+      "provider": "Highlightly",
+      "finalScores": [
+        112,
+        99
+      ],
+      "classification": null,
+      "home": {
+        "id": 25,
+        "code": "DET"
+      },
+      "away": {
+        "id": 3,
+        "code": "DEN"
+      }
+    },
+    {
+      "id": 1615905,
+      "season": "2026-27",
+      "league": "standard",
+      "start": "2026-12-01T00:00:00.000Z",
+      "status": "finished",
+      "type": "unknown",
+      "statsState": "not-fetched",
+      "provider": "Highlightly",
+      "finalScores": [
+        115,
+        103
+      ],
+      "classification": null,
+      "home": {
+        "id": 33,
+        "code": "CHA"
+      },
+      "away": {
+        "id": 50,
+        "code": "WSH"
+      }
+    },
+    {
+      "id": 1608303,
+      "season": "2026-27",
+      "league": "standard",
+      "start": "2026-11-30T02:00:00.000Z",
+      "status": "finished",
+      "type": "unknown",
+      "statsState": "not-fetched",
+      "provider": "Highlightly",
+      "finalScores": [
+        98,
+        116
+      ],
+      "classification": null,
+      "home": {
+        "id": 32,
+        "code": "SAC"
+      },
+      "away": {
+        "id": 41,
+        "code": "MIN"
+      }
+    },
+    {
+      "id": 1608302,
+      "season": "2026-27",
+      "league": "standard",
+      "start": "2026-11-30T01:30:00.000Z",
+      "status": "finished",
+      "type": "unknown",
+      "statsState": "not-fetched",
+      "provider": "Highlightly",
+      "finalScores": [
+        105,
+        103
+      ],
+      "classification": null,
+      "home": {
+        "id": 43,
+        "code": "GS"
+      },
+      "away": {
+        "id": 30,
+        "code": "LAC"
+      }
+    },
+    {
+      "id": 1608301,
+      "season": "2026-27",
+      "league": "standard",
+      "start": "2026-11-29T23:00:00.000Z",
+      "status": "finished",
+      "type": "unknown",
+      "statsState": "not-fetched",
+      "provider": "Highlightly",
+      "finalScores": [
+        112,
+        109
+      ],
+      "classification": null,
+      "home": {
+        "id": 31,
+        "code": "POR"
+      },
+      "away": {
+        "id": 64,
+        "code": "NO"
+      }
+    },
+    {
+      "id": 1608300,
+      "season": "2026-27",
+      "league": "standard",
+      "start": "2026-11-29T23:00:00.000Z",
+      "status": "finished",
+      "type": "unknown",
+      "statsState": "not-fetched",
+      "provider": "Highlightly",
+      "finalScores": [
+        118,
+        105
+      ],
+      "classification": null,
+      "home": {
+        "id": 34,
+        "code": "TOR"
+      },
+      "away": {
+        "id": 3,
+        "code": "DEN"
+      }
+    },
+    {
+      "id": 1608299,
+      "season": "2026-27",
+      "league": "standard",
+      "start": "2026-11-29T23:00:00.000Z",
+      "status": "finished",
+      "type": "unknown",
+      "statsState": "not-fetched",
+      "provider": "Highlightly",
+      "finalScores": [
+        108,
+        132
+      ],
+      "classification": null,
+      "home": {
+        "id": 26,
+        "code": "NY"
+      },
+      "away": {
+        "id": 23,
+        "code": "ATL"
+      }
+    },
+    {
+      "id": 1608298,
+      "season": "2026-27",
+      "league": "standard",
+      "start": "2026-11-29T23:00:00.000Z",
+      "status": "finished",
+      "type": "unknown",
+      "statsState": "not-fetched",
+      "provider": "Highlightly",
+      "finalScores": [
+        101,
+        108
+      ],
+      "classification": null,
+      "home": {
+        "id": 25,
+        "code": "DET"
+      },
+      "away": {
+        "id": 24,
+        "code": "ORL"
+      }
+    },
+    {
+      "id": 1608296,
+      "season": "2026-27",
+      "league": "standard",
+      "start": "2026-11-29T22:00:00.000Z",
+      "status": "finished",
+      "type": "unknown",
+      "statsState": "not-fetched",
+      "provider": "Highlightly",
+      "finalScores": [
+        112,
+        105
+      ],
+      "classification": null,
+      "home": {
+        "id": 45,
+        "code": "UTAH"
+      },
+      "away": {
+        "id": 46,
+        "code": "PHX"
+      }
+    },
+    {
+      "id": 1608295,
+      "season": "2026-27",
+      "league": "standard",
+      "start": "2026-11-29T21:00:00.000Z",
+      "status": "finished",
+      "type": "unknown",
+      "statsState": "not-fetched",
+      "provider": "Highlightly",
+      "finalScores": [
+        126,
+        105
+      ],
+      "classification": null,
+      "home": {
+        "id": 37,
+        "code": "SA"
+      },
+      "away": {
+        "id": 2,
+        "code": "BOS"
+      }
+    },
+    {
+      "id": 1608294,
+      "season": "2026-27",
+      "league": "standard",
+      "start": "2026-11-29T21:00:00.000Z",
+      "status": "finished",
+      "type": "unknown",
+      "statsState": "not-fetched",
+      "provider": "Highlightly",
+      "finalScores": [
+        95,
+        103
+      ],
+      "classification": null,
+      "home": {
+        "id": 42,
+        "code": "MEM"
+      },
+      "away": {
+        "id": 4,
+        "code": "LAL"
+      }
+    },
+    {
+      "id": 1608297,
+      "season": "2026-27",
+      "league": "standard",
+      "start": "2026-11-29T20:30:00.000Z",
+      "status": "finished",
+      "type": "unknown",
+      "statsState": "not-fetched",
+      "provider": "Highlightly",
+      "finalScores": [
+        119,
+        124
+      ],
+      "classification": null,
+      "home": {
+        "id": 35,
+        "code": "CLE"
+      },
+      "away": {
+        "id": 1,
+        "code": "MIA"
+      }
+    },
+    {
+      "id": 1605666,
+      "season": "2026-27",
+      "league": "standard",
+      "start": "2026-11-29T01:30:00.000Z",
+      "status": "finished",
+      "type": "unknown",
+      "statsState": "not-fetched",
+      "provider": "Highlightly",
+      "finalScores": [
+        131,
+        93
+      ],
+      "classification": null,
+      "home": {
+        "id": 28,
+        "code": "HOU"
+      },
+      "away": {
+        "id": 71,
+        "code": "PHI"
+      }
+    },
+    {
+      "id": 1605665,
+      "season": "2026-27",
+      "league": "standard",
+      "start": "2026-11-29T01:00:00.000Z",
+      "status": "finished",
+      "type": "unknown",
+      "statsState": "not-fetched",
+      "provider": "Highlightly",
+      "finalScores": [
+        119,
+        111
+      ],
+      "classification": null,
+      "home": {
+        "id": 39,
+        "code": "MIL"
+      },
+      "away": {
+        "id": 38,
+        "code": "OKC"
+      }
+    },
+    {
+      "id": 1605664,
+      "season": "2026-27",
+      "league": "standard",
+      "start": "2026-11-29T01:00:00.000Z",
+      "status": "finished",
+      "type": "unknown",
+      "statsState": "not-fetched",
+      "provider": "Highlightly",
+      "finalScores": [
+        108,
+        107
+      ],
+      "classification": null,
+      "home": {
+        "id": 27,
+        "code": "CHI"
+      },
+      "away": {
+        "id": 36,
+        "code": "IND"
+      }
+    },
+    {
+      "id": 1605663,
+      "season": "2026-27",
+      "league": "standard",
+      "start": "2026-11-28T23:00:00.000Z",
+      "status": "finished",
+      "type": "unknown",
+      "statsState": "not-fetched",
+      "provider": "Highlightly",
+      "finalScores": [
+        116,
+        118
+      ],
+      "classification": null,
+      "home": {
+        "id": 33,
+        "code": "CHA"
+      },
+      "away": {
+        "id": 49,
+        "code": "BKN"
+      }
+    },
+    {
+      "id": 1605662,
+      "season": "2026-27",
+      "league": "standard",
+      "start": "2026-11-28T22:00:00.000Z",
+      "status": "finished",
+      "type": "unknown",
+      "statsState": "not-fetched",
+      "provider": "Highlightly",
+      "finalScores": [
+        91,
+        116
+      ],
+      "classification": null,
+      "home": {
+        "id": 50,
+        "code": "WSH"
+      },
+      "away": {
+        "id": 24,
+        "code": "ORL"
+      }
+    },
+    {
+      "id": 1599951,
+      "season": "2026-27",
+      "league": "standard",
+      "start": "2026-11-28T02:30:00.000Z",
+      "status": "finished",
+      "type": "unknown",
+      "statsState": "not-fetched",
+      "provider": "Highlightly",
+      "finalScores": [
+        116,
+        94
+      ],
+      "classification": null,
+      "home": {
+        "id": 31,
+        "code": "POR"
+      },
+      "away": {
+        "id": 43,
+        "code": "GS"
+      }
+    },
+    {
+      "id": 1599950,
+      "season": "2026-27",
+      "league": "standard",
+      "start": "2026-11-28T02:30:00.000Z",
+      "status": "finished",
+      "type": "unknown",
+      "statsState": "not-fetched",
+      "provider": "Highlightly",
+      "finalScores": [
+        104,
+        105
+      ],
+      "classification": null,
+      "home": {
+        "id": 30,
+        "code": "LAC"
+      },
+      "away": {
+        "id": 64,
+        "code": "NO"
+      }
+    },
+    {
+      "id": 1599949,
+      "season": "2026-27",
+      "league": "standard",
+      "start": "2026-11-28T02:30:00.000Z",
+      "status": "finished",
+      "type": "unknown",
+      "statsState": "not-fetched",
+      "provider": "Highlightly",
+      "finalScores": [
+        107,
+        120
+      ],
+      "classification": null,
+      "home": {
+        "id": 45,
+        "code": "UTAH"
+      },
+      "away": {
+        "id": 3,
+        "code": "DEN"
+      }
+    },
+    {
+      "id": 1599948,
+      "season": "2026-27",
+      "league": "standard",
+      "start": "2026-11-28T02:30:00.000Z",
+      "status": "finished",
+      "type": "unknown",
+      "statsState": "not-fetched",
+      "provider": "Highlightly",
+      "finalScores": [
+        99,
+        96
+      ],
+      "classification": null,
+      "home": {
+        "id": 37,
+        "code": "SA"
+      },
+      "away": {
+        "id": 4,
+        "code": "LAL"
+      }
+    },
+    {
+      "id": 1599947,
+      "season": "2026-27",
+      "league": "standard",
+      "start": "2026-11-28T02:00:00.000Z",
+      "status": "finished",
+      "type": "unknown",
+      "statsState": "not-fetched",
+      "provider": "Highlightly",
+      "finalScores": [
+        109,
+        113
+      ],
+      "classification": null,
+      "home": {
+        "id": 46,
+        "code": "PHX"
+      },
+      "away": {
+        "id": 40,
+        "code": "DAL"
+      }
+    },
+    {
+      "id": 1599946,
+      "season": "2026-27",
+      "league": "standard",
+      "start": "2026-11-28T01:30:00.000Z",
+      "status": "finished",
+      "type": "unknown",
+      "statsState": "not-fetched",
+      "provider": "Highlightly",
+      "finalScores": [
+        109,
+        114
+      ],
+      "classification": null,
+      "home": {
+        "id": 41,
+        "code": "MIN"
+      },
+      "away": {
+        "id": 42,
+        "code": "MEM"
+      }
+    },
+    {
+      "id": 1599945,
+      "season": "2026-27",
+      "league": "standard",
+      "start": "2026-11-28T01:00:00.000Z",
+      "status": "finished",
+      "type": "unknown",
+      "statsState": "not-fetched",
+      "provider": "Highlightly",
+      "finalScores": [
+        86,
+        87
+      ],
+      "classification": null,
+      "home": {
+        "id": 2,
+        "code": "BOS"
+      },
+      "away": {
+        "id": 23,
+        "code": "ATL"
+      }
+    },
+    {
+      "id": 1599944,
+      "season": "2026-27",
+      "league": "standard",
+      "start": "2026-11-28T00:30:00.000Z",
+      "status": "finished",
+      "type": "unknown",
+      "statsState": "not-fetched",
+      "provider": "Highlightly",
+      "finalScores": [
+        124,
+        100
+      ],
+      "classification": null,
+      "home": {
+        "id": 34,
+        "code": "TOR"
+      },
+      "away": {
+        "id": 49,
+        "code": "BKN"
+      }
+    },
+    {
+      "id": 1599943,
+      "season": "2026-27",
+      "league": "standard",
+      "start": "2026-11-28T00:30:00.000Z",
+      "status": "finished",
+      "type": "unknown",
+      "statsState": "not-fetched",
+      "provider": "Highlightly",
+      "finalScores": [
+        87,
+        111
+      ],
+      "classification": null,
+      "home": {
+        "id": 36,
+        "code": "IND"
+      },
+      "away": {
+        "id": 71,
+        "code": "PHI"
+      }
+    },
+    {
+      "id": 1599942,
+      "season": "2026-27",
+      "league": "standard",
+      "start": "2026-11-28T00:30:00.000Z",
+      "status": "finished",
+      "type": "unknown",
+      "statsState": "not-fetched",
+      "provider": "Highlightly",
+      "finalScores": [
+        113,
+        98
+      ],
+      "classification": null,
+      "home": {
+        "id": 25,
+        "code": "DET"
+      },
+      "away": {
+        "id": 39,
+        "code": "MIL"
+      }
+    },
+    {
+      "id": 1599941,
+      "season": "2026-27",
+      "league": "standard",
+      "start": "2026-11-28T00:00:00.000Z",
+      "status": "finished",
+      "type": "unknown",
+      "statsState": "not-fetched",
+      "provider": "Highlightly",
+      "finalScores": [
+        105,
+        108
+      ],
+      "classification": null,
+      "home": {
+        "id": 26,
+        "code": "NY"
+      },
+      "away": {
+        "id": 1,
+        "code": "MIA"
+      }
+    },
+    {
+      "id": 1589810,
+      "season": "2026-27",
+      "league": "standard",
+      "start": "2026-11-26T03:00:00.000Z",
+      "status": "finished",
+      "type": "unknown",
+      "statsState": "not-fetched",
+      "provider": "Highlightly",
+      "finalScores": [
+        116,
+        111
+      ],
+      "classification": null,
+      "home": {
+        "id": 31,
+        "code": "POR"
+      },
+      "away": {
+        "id": 37,
+        "code": "SA"
+      }
+    }
+  ]
 }
