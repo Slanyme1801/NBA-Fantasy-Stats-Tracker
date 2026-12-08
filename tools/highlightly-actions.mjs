@@ -15,11 +15,20 @@ export function reserveDailyBudget(previous,{now=new Date(),runId}){
   }
   return {version:1,provider:'Highlightly',dayUTC:today,reservedRequests:90,runId:String(runId),reservedAt:now.toISOString(),status:'reserved-before-network'};
 }
-// A late schedule is a deliberate no-op, not a failed collection. Reuse the
-// strict reservation validator so corrupt/future state still fails closed.
+// A GitHub Actions job can start outside its configured cron window. Do not
+// let an overnight invocation consume the new UTC day's only reservation.
+export function reserveHostedDailyBudget(previous,{now=new Date(),runId}){
+  const candidate=reserveDailyBudget(previous,{now,runId});
+  if(now.getUTCHours()<9)throw Object.assign(new Error('Hosted collection cannot reserve before 09:00 UTC'),{code:'BEFORE_COLLECTION_WINDOW'});
+  return candidate;
+}
 export function dailyBudgetEligibility(previous,options){
-  try{reserveDailyBudget(previous,options);return {allowed:true,reason:'available'};}
-  catch(error){if(error.code==='DAILY_BUDGET_RESERVED')return {allowed:false,reason:'already-reserved'};throw error;}
+  try{reserveHostedDailyBudget(previous,options);return {allowed:true,reason:'available'};}
+  catch(error){
+    if(error.code==='DAILY_BUDGET_RESERVED')return {allowed:false,reason:'already-reserved'};
+    if(error.code==='BEFORE_COLLECTION_WINDOW')return {allowed:false,reason:'before-window'};
+    throw error;
+  }
 }
 export function runnerInputs(snapshot,verifiedIdentities=null){
   validateSeason(snapshot);
@@ -83,12 +92,15 @@ if(process.argv[1]&&import.meta.url===pathToFileURL(process.argv[1]).href){
       if(!process.env.GITHUB_OUTPUT)throw new Error('GitHub step output required');
       await fs.appendFile(process.env.GITHUB_OUTPUT,`allowed=${result.allowed}\n`);
       if(!result.allowed){
-        console.log('UTC day already reserved: intentionally skipping this collection without provider calls.');
-        if(process.env.GITHUB_STEP_SUMMARY)await fs.appendFile(process.env.GITHUB_STEP_SUMMARY,'UTC day already reserved by an earlier run. This run intentionally makes no provider calls; this does not prove the earlier run succeeded.\n');
+        const message=result.reason==='before-window'
+          ? 'Before 09:00 UTC: intentionally skipping collection without reserving the quota or calling the provider.'
+          : 'UTC day already reserved by an earlier run. This run intentionally makes no provider calls; this does not prove the earlier run succeeded.';
+        console.log(message);
+        if(process.env.GITHUB_STEP_SUMMARY)await fs.appendFile(process.env.GITHUB_STEP_SUMMARY,message+'\n');
       }
     }else if(process.argv[2]==='reserve'){
       const prior=await readJSON('.github/highlightly-quota.json').catch(e=>{if(e.code==='ENOENT')return null;throw e;});
-      await atomicJSON('.github/highlightly-quota.json',reserveDailyBudget(prior,{runId:process.env.GITHUB_RUN_ID}));
+      await atomicJSON('.github/highlightly-quota.json',reserveHostedDailyBudget(prior,{runId:process.env.GITHUB_RUN_ID}));
     }else if(process.argv[2]==='prepare')await prepareRunner({runId:process.env.GITHUB_RUN_ID});
     else throw new Error('Unknown runner operation');
   }catch{console.error('Highlightly hosted setup refused. Review reservation, public snapshot and run identity.');process.exitCode=1;}

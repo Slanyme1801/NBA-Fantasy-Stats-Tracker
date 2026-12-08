@@ -2610,15 +2610,6 @@
     {
       "dateET": "2026-11-29",
       "timeET": "18:00",
-      "home": "CLE",
-      "away": "MIA",
-      "type": "regular",
-      "source": "https://ak-static.cms.nba.com/wp-content/uploads/sites/46/2026/08/2026-27-NBA-Regular-Season-Schedule-By-Date.pdf#page=6",
-      "verifiedAt": "2026-11-10T21:43:29.194277Z"
-    },
-    {
-      "dateET": "2026-11-29",
-      "timeET": "18:00",
       "home": "DET",
       "away": "ORL",
       "type": "regular",
@@ -2669,6 +2660,15 @@
       "type": "regular",
       "source": "https://ak-static.cms.nba.com/wp-content/uploads/sites/46/2026/08/2026-27-NBA-Regular-Season-Schedule-By-Date.pdf#page=6",
       "verifiedAt": "2026-11-10T21:43:29.194277Z"
+    },
+    {
+      "dateET": "2026-11-29",
+      "timeET": "15:30",
+      "away": "MIA",
+      "home": "CLE",
+      "type": "regular",
+      "source": "https://statsdmz.nba.com/pdfs/20261129/20261129_MIACLE.pdf#page=1",
+      "verifiedAt": "2026-12-03T14:37:33Z"
     },
     {
       "dateET": "2026-11-30",
@@ -2790,20 +2790,20 @@
     {
       "dateET": "2026-12-01",
       "timeET": "22:00",
-      "home": "POR",
-      "away": "MIN",
+      "away": "UTAH",
+      "home": "GS",
       "type": "regular",
-      "source": "https://ak-static.cms.nba.com/wp-content/uploads/sites/46/2026/08/2026-27-NBA-Regular-Season-Schedule-By-Date.pdf#page=6",
-      "verifiedAt": "2026-11-10T21:43:29.194277Z"
+      "source": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-01_11_00PM.pdf#page=5",
+      "verifiedAt": "2026-12-03T14:37:33Z"
     },
     {
       "dateET": "2026-12-01",
       "timeET": "23:00",
-      "home": "GS",
-      "away": "UTAH",
+      "away": "MIN",
+      "home": "POR",
       "type": "regular",
-      "source": "https://ak-static.cms.nba.com/wp-content/uploads/sites/46/2026/08/2026-27-NBA-Regular-Season-Schedule-By-Date.pdf#page=6",
-      "verifiedAt": "2026-11-10T21:43:29.194277Z"
+      "source": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-01_11_00PM.pdf#page=5",
+      "verifiedAt": "2026-12-03T14:37:33Z"
     },
     {
       "dateET": "2026-12-02",
@@ -2887,13 +2887,22 @@
       "verifiedAt": "2026-11-10T21:43:29.194277Z"
     },
     {
-      "dateET": "2026-12-03",
-      "timeET": "19:00",
-      "home": "ATL",
+      "dateET": "2026-12-02",
+      "timeET": "20:00",
       "away": "IND",
+      "home": "ATL",
       "type": "regular",
-      "source": "https://ak-static.cms.nba.com/wp-content/uploads/sites/46/2026/08/2026-27-NBA-Regular-Season-Schedule-By-Date.pdf#page=7",
-      "verifiedAt": "2026-11-10T21:43:29.194277Z"
+      "source": "https://www.nba.com/pacers/news/pacers-schedule-updated-after-2026-nba-cup-group-play",
+      "verifiedAt": "2026-12-03T14:37:33Z"
+    },
+    {
+      "dateET": "2026-12-02",
+      "timeET": "20:00",
+      "away": "TOR",
+      "home": "SA",
+      "type": "regular",
+      "source": "https://statsdmz.nba.com/pdfs/20261202/20261202_TORSAS.pdf#page=1",
+      "verifiedAt": "2026-12-03T14:37:33Z"
     },
     {
       "dateET": "2026-12-03",
@@ -2915,21 +2924,282 @@
     },
     {
       "dateET": "2026-12-03",
-      "timeET": "20:00",
-      "home": "SA",
-      "away": "TOR",
-      "type": "regular",
-      "source": "https://ak-static.cms.nba.com/wp-content/uploads/sites/46/2026/08/2026-27-NBA-Regular-Season-Schedule-By-Date.pdf#page=7",
-      "verifiedAt": "2026-11-10T21:43:29.194277Z"
-    },
-    {
-      "dateET": "2026-12-03",
       "timeET": "22:00",
       "home": "POR",
       "away": "UTAH",
       "type": "regular",
       "source": "https://ak-static.cms.nba.com/wp-content/uploads/sites/46/2026/08/2026-27-NBA-Regular-Season-Schedule-By-Date.pdf#page=7",
       "verifiedAt": "2026-11-10T21:43:29.194277Z"
+    },
+    {
+      "dateET": "2026-12-04",
+      "timeET": "19:00",
+      "home": "ATL",
+      "away": "PHI",
+      "type": "regular",
+      "source": "https://www.nba.com/news/emirates-nba-cup-key-dates-schedule#knockout-rounds",
+      "verifiedAt": "2026-12-03T14:37:33Z"
+    },
+    {
+      "dateET": "2026-12-04",
+      "timeET": "21:30",
+      "home": "DAL",
+      "away": "SA",
+      "type": "regular",
+      "source": "https://www.nba.com/news/emirates-nba-cup-key-dates-schedule#knockout-rounds",
+      "verifiedAt": "2026-12-03T14:37:33Z"
+    },
+    {
+      "dateET": "2026-12-05",
+      "timeET": "19:30",
+      "home": "DET",
+      "away": "BOS",
+      "type": "regular",
+      "source": "https://www.nba.com/news/emirates-nba-cup-key-dates-schedule#knockout-rounds",
+      "verifiedAt": "2026-12-03T14:37:33Z"
+    },
+    {
+      "dateET": "2026-12-05",
+      "timeET": "22:00",
+      "home": "POR",
+      "away": "MEM",
+      "type": "regular",
+      "source": "https://www.nba.com/news/emirates-nba-cup-key-dates-schedule#knockout-rounds",
+      "verifiedAt": "2026-12-03T14:37:33Z"
+    },
+    {
+      "dateET": "2026-12-06",
+      "timeET": "15:30",
+      "home": "HOU",
+      "away": "PHX",
+      "type": "regular",
+      "source": "https://www.nba.com/games?date=2026-12-06",
+      "verifiedAt": "2026-12-03T14:37:33Z"
+    },
+    {
+      "dateET": "2026-12-06",
+      "timeET": "17:00",
+      "home": "UTAH",
+      "away": "MIL",
+      "type": "regular",
+      "source": "https://www.nba.com/games?date=2026-12-06",
+      "verifiedAt": "2026-12-03T14:37:33Z"
+    },
+    {
+      "dateET": "2026-12-06",
+      "timeET": "18:00",
+      "home": "CLE",
+      "away": "ORL",
+      "type": "regular",
+      "source": "https://www.nba.com/games?date=2026-12-06",
+      "verifiedAt": "2026-12-03T14:37:33Z"
+    },
+    {
+      "dateET": "2026-12-06",
+      "timeET": "18:00",
+      "home": "NY",
+      "away": "WSH",
+      "type": "regular",
+      "source": "https://www.nba.com/games?date=2026-12-06",
+      "verifiedAt": "2026-12-03T14:37:33Z"
+    },
+    {
+      "dateET": "2026-12-06",
+      "timeET": "19:00",
+      "home": "OKC",
+      "away": "LAL",
+      "type": "regular",
+      "source": "https://www.nba.com/games?date=2026-12-06",
+      "verifiedAt": "2026-12-03T14:37:33Z"
+    },
+    {
+      "dateET": "2026-12-06",
+      "timeET": "19:00",
+      "home": "MIN",
+      "away": "LAC",
+      "type": "regular",
+      "source": "https://www.nba.com/games?date=2026-12-06",
+      "verifiedAt": "2026-12-03T14:37:33Z"
+    },
+    {
+      "dateET": "2026-12-06",
+      "timeET": "21:00",
+      "home": "DEN",
+      "away": "SAC",
+      "type": "regular",
+      "source": "https://www.nba.com/games?date=2026-12-06",
+      "verifiedAt": "2026-12-03T14:37:33Z"
+    },
+    {
+      "dateET": "2026-12-07",
+      "timeET": "19:00",
+      "home": "IND",
+      "away": "MIA",
+      "type": "regular",
+      "source": "https://www.nba.com/games?date=2026-12-07",
+      "verifiedAt": "2026-12-03T14:37:33Z"
+    },
+    {
+      "dateET": "2026-12-07",
+      "timeET": "19:30",
+      "home": "TOR",
+      "away": "CHA",
+      "type": "regular",
+      "source": "https://www.nba.com/games?date=2026-12-07",
+      "verifiedAt": "2026-12-03T14:37:33Z"
+    },
+    {
+      "dateET": "2026-12-07",
+      "timeET": "20:00",
+      "home": "CHI",
+      "away": "BKN",
+      "type": "regular",
+      "source": "https://www.nba.com/games?date=2026-12-07",
+      "verifiedAt": "2026-12-03T14:37:33Z"
+    },
+    {
+      "dateET": "2026-12-07",
+      "timeET": "20:00",
+      "home": "NO",
+      "away": "GS",
+      "type": "regular",
+      "source": "https://www.nba.com/games?date=2026-12-07",
+      "verifiedAt": "2026-12-03T14:37:33Z"
+    },
+    {
+      "dateET": "2026-12-08",
+      "timeET": "19:00",
+      "home": "ATL",
+      "away": "BOS",
+      "type": "regular",
+      "source": "https://www.nba.com/game/bos-vs-atl-0022601229",
+      "verifiedAt": "2026-12-06T11:36:43Z"
+    },
+    {
+      "dateET": "2026-12-08",
+      "timeET": "21:30",
+      "home": "MEM",
+      "away": "SA",
+      "type": "regular",
+      "source": "https://www.nba.com/game/sas-vs-mem-0022601230",
+      "verifiedAt": "2026-12-06T11:36:43Z"
+    },
+    {
+      "dateET": "2026-12-10",
+      "timeET": "19:00",
+      "home": "CHA",
+      "away": "NY",
+      "type": "regular",
+      "source": "https://www.nba.com/games?date=2026-12-10",
+      "verifiedAt": "2026-12-03T14:37:33Z"
+    },
+    {
+      "dateET": "2026-12-10",
+      "timeET": "19:00",
+      "home": "ORL",
+      "away": "CHI",
+      "type": "regular",
+      "source": "https://www.nba.com/games?date=2026-12-10",
+      "verifiedAt": "2026-12-03T14:37:33Z"
+    },
+    {
+      "dateET": "2026-12-10",
+      "timeET": "19:00",
+      "home": "WSH",
+      "away": "IND",
+      "type": "regular",
+      "source": "https://www.nba.com/games?date=2026-12-10",
+      "verifiedAt": "2026-12-03T14:37:33Z"
+    },
+    {
+      "dateET": "2026-12-10",
+      "timeET": "19:00",
+      "home": "PHI",
+      "away": "DET",
+      "type": "regular",
+      "source": "https://www.nba.com/game/det-vs-phi-0022601227",
+      "verifiedAt": "2026-12-06T11:36:43Z"
+    },
+    {
+      "dateET": "2026-12-10",
+      "timeET": "19:30",
+      "home": "BKN",
+      "away": "NO",
+      "type": "regular",
+      "source": "https://www.nba.com/games?date=2026-12-10",
+      "verifiedAt": "2026-12-03T14:37:33Z"
+    },
+    {
+      "dateET": "2026-12-10",
+      "timeET": "19:30",
+      "home": "MIA",
+      "away": "CLE",
+      "type": "regular",
+      "source": "https://www.nba.com/games?date=2026-12-10",
+      "verifiedAt": "2026-12-03T14:37:33Z"
+    },
+    {
+      "dateET": "2026-12-10",
+      "timeET": "20:00",
+      "home": "MIL",
+      "away": "TOR",
+      "type": "regular",
+      "source": "https://www.nba.com/games?date=2026-12-10",
+      "verifiedAt": "2026-12-03T14:37:33Z"
+    },
+    {
+      "dateET": "2026-12-10",
+      "timeET": "20:00",
+      "home": "DAL",
+      "away": "POR",
+      "type": "regular",
+      "source": "https://www.nba.com/game/por-vs-dal-0022601228",
+      "verifiedAt": "2026-12-06T11:36:43Z"
+    },
+    {
+      "dateET": "2026-12-10",
+      "timeET": "21:00",
+      "home": "PHX",
+      "away": "OKC",
+      "type": "regular",
+      "source": "https://www.nba.com/games?date=2026-12-10",
+      "verifiedAt": "2026-12-03T14:37:33Z"
+    },
+    {
+      "dateET": "2026-12-10",
+      "timeET": "22:00",
+      "home": "SAC",
+      "away": "MIN",
+      "type": "regular",
+      "source": "https://www.nba.com/games?date=2026-12-10",
+      "verifiedAt": "2026-12-03T14:37:33Z"
+    },
+    {
+      "dateET": "2026-12-10",
+      "timeET": "22:00",
+      "home": "LAL",
+      "away": "UTAH",
+      "type": "regular",
+      "source": "https://www.nba.com/games?date=2026-12-10",
+      "verifiedAt": "2026-12-03T14:37:33Z"
+    },
+    {
+      "dateET": "2026-12-10",
+      "timeET": "22:00",
+      "home": "GS",
+      "away": "DEN",
+      "type": "regular",
+      "source": "https://www.nba.com/games?date=2026-12-10",
+      "verifiedAt": "2026-12-03T14:37:33Z"
+    },
+    {
+      "dateET": "2026-12-10",
+      "timeET": "22:30",
+      "home": "LAC",
+      "away": "HOU",
+      "type": "regular",
+      "source": "https://www.nba.com/games?date=2026-12-10",
+      "verifiedAt": "2026-12-03T14:37:33Z"
     },
     {
       "dateET": "2026-12-12",

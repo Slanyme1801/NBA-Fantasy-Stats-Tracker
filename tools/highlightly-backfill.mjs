@@ -3,6 +3,7 @@ import {SEASON,emptySeason,validateIdentityMap,validateSeason,migrateHighlightly
 import {PROVIDER,parseMatches,normalizeMatch,parseBoxScore,normalizeBoxScore,providerPlayers,localMatchDay,datesInRange} from './highlightly.mjs';
 import {makeCachedLoader,mergeHighlightly,validatePrivate} from './highlightly-private.mjs';
 import {isReviewedSacGsw} from './nba-official-sacgsw.mjs';
+import {reviewedOfficialCoverage} from './nba-official-recovery.mjs';
 import {verifiedSchedule} from './highlightly-schedule.mjs';
 import {emptyPending,publicPendingBoxes,pendingBody} from './highlightly-pending.mjs';
 import {checkOfficialParticipation} from './highlightly-participation-reference.mjs';
@@ -74,7 +75,8 @@ export async function runSeasonBackfill({client,cache,previous=null,identities,s
     next.offset+=page.data.length;next.complete=next.offset===next.total;validateInventoryState(next,timestamp);await saveState(next);state=next;
   }
   const oldGames=new Map((previous?.games||[]).map(g=>[g.id,g]));
-  const staleCompleted=pending.games.filter(entry=>oldGames.get(entry.game.id)?.statsState==='available'&&!oldGames.get(entry.game.id)?.refreshIssue&&Number.isFinite(Date.parse(oldGames.get(entry.game.id)?.boxScoreCheckedAt))&&Date.parse(oldGames.get(entry.game.id).boxScoreCheckedAt)>=Date.parse(entry.fetchedAt));
+  const officialCoverage=reviewedOfficialCoverage([...oldGames.values()]);
+  const staleCompleted=pending.games.filter(entry=>officialCoverage(entry.game)||oldGames.get(entry.game.id)?.statsState==='available'&&!oldGames.get(entry.game.id)?.refreshIssue&&Number.isFinite(Date.parse(oldGames.get(entry.game.id)?.boxScoreCheckedAt))&&Date.parse(oldGames.get(entry.game.id).boxScoreCheckedAt)>=Date.parse(entry.fetchedAt));
   if(staleCompleted.length){pending.games=pending.games.filter(entry=>!staleCompleted.includes(entry));await savePendingState();}
   const observedGames=[...state.games,...pending.games.filter(entry=>!state.games.some(g=>g.id===entry.game.id)).map(entry=>entry.game)];
   const outsideDateScopeFinished=observedGames.filter(g=>localMatchDay(g)<seasonStart.date).length;
@@ -87,12 +89,13 @@ export async function runSeasonBackfill({client,cache,previous=null,identities,s
   });
   const cutoff=new Date(now()-correctionDays*86400000).toISOString().slice(0,10),attemptedToday=g=>oldGames.get(g.id)?.boxScoreCheckedAt?.slice(0,10)===dayUTC;
   const blockedSourceToday=g=>oldGames.get(g.id)?.refreshIssue?.code==='source-data-error'&&oldGames.get(g.id).refreshIssue.attemptedAt?.slice(0,10)===dayUTC;
-  const eligible=inventory.filter(g=>g.type!=='unknown'&&!isReviewedSacGsw(oldGames.get(g.id)));
+  const workInventory=inventory.filter(g=>!officialCoverage(g));
+  const eligible=workInventory.filter(g=>g.type!=='unknown'&&!isReviewedSacGsw(oldGames.get(g.id)));
   const corrections=eligible.filter(g=>oldGames.get(g.id)?.statsState==='available'&&localMatchDay(g)>=cutoff&&!attemptedToday(g)&&!blockedSourceToday(g)&&oldGames.get(g.id)?.refreshIssue?.code!=='source-data-error').sort((a,b)=>a.start.localeCompare(b.start)||a.id-b.id).slice(0,maxCorrectionGames);
   const backlog=eligible.filter(g=>(oldGames.get(g.id)?.statsState!=='available'||pending.games.some(entry=>entry.game.id===g.id)||['unmapped-players','source-data-error'].includes(oldGames.get(g.id)?.refreshIssue?.code))&&!blockedSourceToday(g)&&!corrections.some(c=>c.id===g.id)&&oldGames.get(g.id)?.refreshIssue?.code!=='source-data-error').sort((a,b)=>a.start.localeCompare(b.start)||a.id-b.id);
   const sourceRetries=eligible.filter(g=>oldGames.get(g.id)?.refreshIssue?.code==='source-data-error'&&!blockedSourceToday(g)).sort((a,b)=>a.start.localeCompare(b.start)||a.id-b.id).slice(0,maxSourceRetriesPerRun);
   const queue=[...corrections,...backlog,...sourceRetries],incoming=new Map(),lines=[];
-  for(const game of inventory){const old=oldGames.get(game.id);
+  for(const game of workInventory){const old=oldGames.get(game.id);
     if(old?.statsState==='available'){incoming.set(game.id,{...old,type:game.type,classification:game.classification});lines.push(...previous.lines.filter(l=>l.gameId===game.id));}
     else if(old?.refreshIssue?.code==='source-data-error'){incoming.set(game.id,{...game,statsState:'missing',refreshIssue:old.refreshIssue,boxScoreCheckedAt:old.boxScoreCheckedAt});}
     else incoming.set(game.id,game.type==='unknown'?game:{...game,statsState:'missing',refreshIssue:{code:'backfill-pending',attemptedAt:timestamp,preservedPreviousBoxScore:false}});

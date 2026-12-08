@@ -102,3 +102,51 @@ test('fallback schedules are serialized and gate all network collection steps on
  const gates=[...s.matchAll(/steps.budget.outputs.allowed == 'true'/g)];assert.equal(gates.length,4);
  assert.match(s,/if: always\(\) && steps.prepare.outcome == 'success'/);
 });
+
+test('hosted quota CLI skips before 09 UTC without writing the ledger; first morning run alone can reserve',async()=>{
+ const {spawnSync}=await import('node:child_process');
+ const {tmpdir}=await import('node:os');
+ const {join}=await import('node:path');
+ const {fileURLToPath}=await import('node:url');
+ const tmp=await fs.mkdtemp(join(tmpdir(),'highlightly-utc-window-'));
+ const cli=fileURLToPath(new URL('../tools/highlightly-actions.mjs',import.meta.url));
+ const clock=join(tmp,'clock.mjs'),out=join(tmp,'output'),sum=join(tmp,'summary');
+ const ledger=join(tmp,'.github','highlightly-quota.json');
+ try{
+  await fs.mkdir(join(tmp,'.github'));
+  await fs.writeFile(clock,"const RealDate=Date;globalThis.Date=class TestDate extends RealDate{constructor(...args){super(...(args.length?args:[process.env.TEST_FIXED_UTC]));}};\n");
+  const run=(operation,time,runId='47950233070')=>spawnSync(process.execPath,['--import',clock,cli,operation],{
+   cwd:tmp,encoding:'utf8',env:{PATH:process.env.PATH,GITHUB_ACTIONS:'true',GITHUB_RUN_ID:runId,GITHUB_OUTPUT:out,GITHUB_STEP_SUMMARY:sum,TEST_FIXED_UTC:time}
+  });
+  const yesterday=reserveDailyBudget(null,{now:new Date('2026-12-07T09:17:00Z'),runId:'1'});
+  const initial=JSON.stringify(yesterday);
+  await fs.writeFile(ledger,initial);
+  for(const time of ['2026-12-08T00:04:09.485Z','2026-12-08T08:59:59.999Z']){
+   await fs.writeFile(out,'');
+   assert.equal(run('eligibility',time).status,0);
+   assert.equal(await fs.readFile(out,'utf8'),'allowed=false\n');
+   assert.equal(run('reserve',time).status,1);
+   assert.equal(await fs.readFile(ledger,'utf8'),initial);
+  }
+  assert.match(await fs.readFile(sum,'utf8'),/without reserving the quota or calling the provider/);
+  const opens='2026-12-08T09:00:00Z';
+  await fs.writeFile(out,'');
+  assert.equal(run('eligibility',opens).status,0);
+  assert.equal(await fs.readFile(out,'utf8'),'allowed=true\n');
+  assert.equal(run('reserve',opens).status,0);
+  const reserved=await fs.readFile(ledger,'utf8');
+  assert.equal(JSON.parse(reserved).dayUTC,'2026-12-08');
+  assert.equal(JSON.parse(reserved).reservedRequests,90);
+  const fallback='2026-12-08T10:47:00Z';
+  await fs.writeFile(out,'');
+  assert.equal(run('eligibility',fallback,'2').status,0);
+  assert.equal(await fs.readFile(out,'utf8'),'allowed=false\n');
+  assert.equal(run('reserve',fallback,'2').status,1);
+  assert.equal(await fs.readFile(ledger,'utf8'),reserved);
+  await fs.writeFile(ledger,'{"version":0}');
+  await fs.writeFile(out,'');
+  assert.equal(run('eligibility','2026-12-08T00:04:09.485Z').status,1);
+  assert.equal(await fs.readFile(out,'utf8'),'');
+  assert.equal(await fs.readFile(ledger,'utf8'),'{"version":0}');
+ }finally{await fs.rm(tmp,{recursive:true,force:true});}
+});
