@@ -6,10 +6,11 @@ import {runSeasonBackfill} from '../tools/highlightly-backfill.mjs';
 import {publicHighlightlySnapshot} from '../tools/highlightly-public.mjs';
 import {isReviewedOfficialBox,reviewedOfficialCoverage} from '../tools/nba-official-recovery.mjs';
 
-test('twenty-two published NBA finals have exact verified provenance and complete box scores',async()=>{
+test('published NBA finals have exact verified provenance and complete box scores',async()=>{
   const data=await published(), reference=await readJSON('config/nba-official-boxes.verified.json');
   const official=data.games.filter(isReviewedOfficialBox);
-  assert.equal(official.length,22);
+  assert(official.length>=22);
+  assert.equal(official.length,reference.games.length);
   const covers=reviewedOfficialCoverage(official);
   for(const ref of reference.games){
     const game=official.find(g=>g.id===ref.id);
@@ -28,7 +29,9 @@ test('next provider inventory preserves official lines and never fetches the sam
   const data=await published(),{authorization,candidate,identities}=runnerInputs(data);
   const reference=data.games.filter(isReviewedOfficialBox);
   const picked=[reference[0],reference.at(-1)];assert(picked.every(Boolean));
-  const now=Date.parse('2026-12-09T09:17:00Z');
+  const latest=Math.max(...picked.map(game=>Date.parse(game.start)));
+  const dayUTC=new Date(latest+86_400_000).toISOString().slice(0,10);
+  const now=Date.parse(dayUTC+'T09:17:00Z');
   const raw=picked.map((game,i)=>({...game,id:i===0?game.id:1940001+i,type:'unknown',classification:null,statsState:'not-fetched',
     nbaGameId:undefined,boxScoreSource:undefined}));
   const ids=raw.map(g=>g.id);
@@ -36,7 +39,7 @@ test('next provider inventory preserves official lines and never fetches the sam
     client:async()=>assert.fail('A protected fixture must not trigger a provider request'),
     cache:{get:async()=>null,put:async()=>assert.fail('No provider data expected')},
     previous:candidate,identities,schedule:await readJSON('config/highlightly-schedule.verified.json'),now:()=>now,
-    inventoryState:{version:1,provider:'Highlightly',season:data.season,dayUTC:'2026-12-09',
+    inventoryState:{version:1,provider:'Highlightly',season:data.season,dayUTC,
       offset:raw.length,total:raw.length,complete:true,seenIds:ids,games:raw}
   });
   const result=publicHighlightlySnapshot(actual.snapshot,authorization);

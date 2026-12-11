@@ -1,6 +1,6 @@
 {
   "season": "2026-27",
-  "verifiedAt": "2026-12-08T12:12:39.645Z",
+  "verifiedAt": "2026-12-11T19:48:17.688Z",
   "games": [
     {
       "id": 1608297,
@@ -330,6 +330,231 @@
       ],
       "played": 23,
       "dnp": 3,
+      "missing": 0
+    },
+    {
+      "id": 9222601229,
+      "nbaGameId": "0022601229",
+      "source": "https://www.nba.com/game/bos-vs-atl-0022601229/box-score",
+      "start": "2026-12-09T00:00:00.000Z",
+      "homeId": 23,
+      "awayId": 2,
+      "finalScores": [
+        97,
+        111
+      ],
+      "played": 18,
+      "dnp": 8,
+      "missing": 0
+    },
+    {
+      "id": 9222601230,
+      "nbaGameId": "0022601230",
+      "source": "https://www.nba.com/game/sas-vs-mem-0022601230/box-score",
+      "start": "2026-12-09T02:30:00.000Z",
+      "homeId": 42,
+      "awayId": 37,
+      "finalScores": [
+        91,
+        109
+      ],
+      "played": 24,
+      "dnp": 0,
+      "missing": 0
+    },
+    {
+      "id": 9222601216,
+      "nbaGameId": "0022601216",
+      "source": "https://www.nba.com/game/nyk-vs-cha-0022601216/box-score",
+      "start": "2026-12-11T00:00:00.000Z",
+      "homeId": 33,
+      "awayId": 26,
+      "finalScores": [
+        103,
+        114
+      ],
+      "played": 21,
+      "dnp": 4,
+      "missing": 0
+    },
+    {
+      "id": 9222601217,
+      "nbaGameId": "0022601217",
+      "source": "https://www.nba.com/game/chi-vs-orl-0022601217/box-score",
+      "start": "2026-12-11T00:00:00.000Z",
+      "homeId": 24,
+      "awayId": 27,
+      "finalScores": [
+        101,
+        106
+      ],
+      "played": 20,
+      "dnp": 4,
+      "missing": 0
+    },
+    {
+      "id": 9222601218,
+      "nbaGameId": "0022601218",
+      "source": "https://www.nba.com/game/ind-vs-was-0022601218/box-score",
+      "start": "2026-12-11T00:00:00.000Z",
+      "homeId": 50,
+      "awayId": 36,
+      "finalScores": [
+        106,
+        105
+      ],
+      "played": 19,
+      "dnp": 8,
+      "missing": 0
+    },
+    {
+      "id": 9222601227,
+      "nbaGameId": "0022601227",
+      "source": "https://www.nba.com/game/det-vs-phi-0022601227/box-score",
+      "start": "2026-12-11T00:00:00.000Z",
+      "homeId": 71,
+      "awayId": 25,
+      "finalScores": [
+        93,
+        110
+      ],
+      "played": 22,
+      "dnp": 2,
+      "missing": 0
+    },
+    {
+      "id": 9222601219,
+      "nbaGameId": "0022601219",
+      "source": "https://www.nba.com/game/nop-vs-bkn-0022601219/box-score",
+      "start": "2026-12-11T00:30:00.000Z",
+      "homeId": 49,
+      "awayId": 64,
+      "finalScores": [
+        121,
+        116
+      ],
+      "played": 21,
+      "dnp": 3,
+      "missing": 0
+    },
+    {
+      "id": 9222601220,
+      "nbaGameId": "0022601220",
+      "source": "https://www.nba.com/game/cle-vs-mia-0022601220/box-score",
+      "start": "2026-12-11T00:30:00.000Z",
+      "homeId": 1,
+      "awayId": 35,
+      "finalScores": [
+        139,
+        89
+      ],
+      "played": 25,
+      "dnp": 2,
+      "missing": 0
+    },
+    {
+      "id": 9222601221,
+      "nbaGameId": "0022601221",
+      "source": "https://www.nba.com/game/tor-vs-mil-0022601221/box-score",
+      "start": "2026-12-11T01:00:00.000Z",
+      "homeId": 39,
+      "awayId": 34,
+      "finalScores": [
+        119,
+        130
+      ],
+      "played": 20,
+      "dnp": 6,
+      "missing": 0
+    },
+    {
+      "id": 9222601228,
+      "nbaGameId": "0022601228",
+      "source": "https://www.nba.com/game/por-vs-dal-0022601228/box-score",
+      "start": "2026-12-11T01:00:00.000Z",
+      "homeId": 40,
+      "awayId": 31,
+      "finalScores": [
+        129,
+        95
+      ],
+      "played": 24,
+      "dnp": 5,
+      "missing": 0
+    },
+    {
+      "id": 9222601222,
+      "nbaGameId": "0022601222",
+      "source": "https://www.nba.com/game/okc-vs-phx-0022601222/box-score",
+      "start": "2026-12-11T02:00:00.000Z",
+      "homeId": 46,
+      "awayId": 38,
+      "finalScores": [
+        104,
+        123
+      ],
+      "played": 25,
+      "dnp": 0,
+      "missing": 0
+    },
+    {
+      "id": 9222601225,
+      "nbaGameId": "0022601225",
+      "source": "https://www.nba.com/game/min-vs-sac-0022601225/box-score",
+      "start": "2026-12-11T03:00:00.000Z",
+      "homeId": 32,
+      "awayId": 41,
+      "finalScores": [
+        109,
+        106
+      ],
+      "played": 19,
+      "dnp": 6,
+      "missing": 0
+    },
+    {
+      "id": 9222601224,
+      "nbaGameId": "0022601224",
+      "source": "https://www.nba.com/game/uta-vs-lal-0022601224/box-score",
+      "start": "2026-12-11T03:00:00.000Z",
+      "homeId": 4,
+      "awayId": 45,
+      "finalScores": [
+        119,
+        120
+      ],
+      "played": 20,
+      "dnp": 7,
+      "missing": 0
+    },
+    {
+      "id": 9222601223,
+      "nbaGameId": "0022601223",
+      "source": "https://www.nba.com/game/den-vs-gsw-0022601223/box-score",
+      "start": "2026-12-11T03:00:00.000Z",
+      "homeId": 43,
+      "awayId": 3,
+      "finalScores": [
+        142,
+        117
+      ],
+      "played": 25,
+      "dnp": 2,
+      "missing": 0
+    },
+    {
+      "id": 9222601226,
+      "nbaGameId": "0022601226",
+      "source": "https://www.nba.com/game/hou-vs-lac-0022601226/box-score",
+      "start": "2026-12-11T03:30:00.000Z",
+      "homeId": 30,
+      "awayId": 28,
+      "finalScores": [
+        113,
+        127
+      ],
+      "played": 25,
+      "dnp": 2,
       "missing": 0
     }
   ]
