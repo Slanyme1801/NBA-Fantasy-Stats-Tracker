@@ -1,0 +1,69 @@
+/* FA uses the same editorial palette, type scale and controls as Courtside. */
+.fa-room{margin:0 0 32px;color:var(--ink)}
+#view .hero.fa-hero{max-width:none}
+.fa-hero-top{display:grid;grid-template-columns:minmax(0,1fr) minmax(max-content,13%);gap:20px;align-items:end}
+#view .fa-hero h1{font-size:clamp(3.15rem,7.3vw,6.35rem)}
+.fa-rule{min-width:100px;align-self:end;padding:0 0 2px 16px;border-left:1px solid var(--line);color:var(--ink)}
+.fa-rule strong{display:block;font:700 clamp(2rem,4.5vw,3.3rem)/1 var(--court-display);font-variant-numeric:tabular-nums}
+.fa-rule span{display:block;margin-top:4px;font-size:.7rem;font-weight:800;letter-spacing:.08em;color:var(--ink-dim)}
+.fa-context{display:flex;justify-content:space-between;gap:4px 16px;flex-wrap:wrap;padding:8px 0;border-bottom:1px solid var(--line);color:var(--ink-dim);font-size:.83rem;font-weight:650}
+.fa-notice{margin:10px 0;padding:7px 10px;background:var(--bg-2);border-left:3px solid var(--amber);font-size:.85rem;color:var(--ink)}
+.fa-notice p{margin:2px 0}.fa-source-line{font-size:.78rem;color:var(--ink-dim)}
+.fa-controls{display:grid;grid-template-columns:max-content minmax(150px,1fr) minmax(105px,.24fr) max-content;align-items:end;gap:8px;margin:12px 0 15px}
+.fa-controls label{color:var(--ink-dim);font-size:.8rem;font-weight:650}
+.fa-search,.fa-select{display:grid;gap:2px}
+.fa-controls :is(input[type=search],select){width:100%;box-sizing:border-box;font:inherit;color:var(--ink);background:transparent;border:1px solid var(--line);border-radius:0;min-height:44px;padding:6px 9px}
+.fa-switch.dashboard-periods{display:flex;gap:5px;margin:0;flex-wrap:nowrap}
+.fa-switch.dashboard-periods .btn{white-space:nowrap}
+.fa-check{display:flex;grid-column:4;grid-row:1;align-items:center;gap:6px;min-height:44px;padding:0 3px;white-space:nowrap}
+.fa-check input{accent-color:var(--ink);inline-size:16px;block-size:16px}
+.fa-list-head{display:flex;justify-content:space-between;align-items:end;border-top:4px solid var(--ink);gap:8px;padding:9px 0 6px}
+.fa-list-head h2{margin:0;font:700 clamp(1.75rem,3.4vw,2.6rem)/.98 var(--court-display);color:var(--ink)}
+.fa-list-head span,.fa-method p{font-size:.85rem;color:var(--ink-dim)}
+.fa-list,.fa-fixtures{list-style:none;padding:0;margin:0}
+.fa-row{border-top:1px solid var(--line);border-inline-start:3px solid var(--court-team,var(--line));padding:0 7px 0 6px;background:transparent}
+.fa-row:last-child{border-bottom:1px solid var(--line)}
+.fa-row:hover,.fa-row:focus-within{background:var(--panel)}
+.fa-mainrow{display:grid;grid-template-columns:2.15rem 44px minmax(130px,1fr) minmax(88px,.44fr) minmax(89px,.38fr) minmax(98px,.45fr);align-items:center;gap:9px;min-height:60px}
+.fa-rank{font:700 1.2rem/1 var(--court-display);color:var(--ink-dim);font-variant-numeric:tabular-nums;text-align:center}
+.fa-avatar{position:relative;inline-size:44px;block-size:44px;display:grid;place-items:center;overflow:hidden;isolation:isolate;background:var(--bg-2);color:var(--ink);font-size:.74rem;font-weight:800;border-radius:50%}
+.fa-avatar .trade-avatar{position:relative;display:grid;place-items:center;inline-size:100%;block-size:100%;overflow:hidden;border-radius:inherit}
+.fa-avatar svg,.fa-avatar img{max-inline-size:100%;max-block-size:100%;object-fit:contain}
+.fa-name.text-button{display:block;text-align:left;color:var(--ink);background:none;border:0;padding:0;min-height:34px;font:inherit;font-weight:800;overflow-wrap:anywhere;line-height:1.15;cursor:pointer}
+.fa-name:hover{text-decoration:underline;text-underline-offset:3px}
+.fa-player>span,.fa-mainrow small{display:block;font-size:.74rem;color:var(--ink-dim);line-height:1.25}
+.fa-mainrow :is(.fa-value,.fa-form,.fa-volume){text-align:right}
+.fa-mainrow strong{font-variant-numeric:tabular-nums;color:var(--ink)}
+.fa-value strong{font:700 1.55rem/.95 var(--court-display)}
+.fa-detail{margin:0 0 0 96px;padding:0 0 4px;border:0;background:none}
+.fa-detail summary,.fa-method summary{color:var(--ink);cursor:pointer;min-height:32px;padding:4px 0;margin:0;font-size:.83rem;font-weight:700;line-height:1.4}
+.fa-metrics{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px;margin:5px 0 7px;color:var(--ink)}
+.fa-metrics div{background:var(--bg-2);padding:5px 8px;border:0}.fa-metrics dt{font-size:.72rem;color:var(--ink-dim)}.fa-metrics dd{margin:1px 0;font-size:.84rem;font-weight:730}
+.fa-fixtures{display:flex;gap:4px;flex-wrap:wrap}.fa-fixtures li{border:1px solid var(--line);padding:4px 6px;font-size:.78rem}
+.fa-fixtures .fa-today{color:var(--ink);background:var(--bg-2);border-left:3px solid var(--amber);font-weight:730}
+.fa-method{margin-top:12px;padding:5px 0;border:0;border-block:1px solid var(--line);background:transparent}
+.fa-method a{color:var(--ink);text-underline-offset:2px}
+.fa-empty{padding:20px 4px;color:var(--ink-dim)}
+@media(max-width:760px){
+ .fa-hero-top{gap:8px}
+ #view .fa-hero h1{font-size:clamp(2.1rem,9vw,3.7rem)}
+ .fa-rule{min-width:69px;padding:0 0 2px 6px}.fa-rule span{font-size:.56rem;letter-spacing:.03em}.fa-rule strong{font-size:1.7rem}
+ .fa-context{padding:6px 0;font-size:.73rem}
+ .fa-notice{margin:7px 0;font-size:.79rem;padding:5px 7px}
+ .fa-controls{grid-template-columns:minmax(0,1fr) minmax(92px,.57fr);gap:6px;margin:10px 0}
+ .fa-controls :is(input[type=search],select){font-size:16px}
+ .fa-switch{grid-column:1;width:max-content;max-width:100%}
+ .fa-check{grid-column:2;grid-row:1;min-height:44px;justify-self:end;white-space:nowrap}
+ .fa-list-head{border-top-width:2px;padding-top:7px}
+ .fa-row{padding:0 5px 0 3px}
+ .fa-mainrow{grid-template-columns:1.4rem 34px minmax(0,1fr) 41px 61px;gap:5px;min-height:57px}
+ .fa-avatar{inline-size:34px;block-size:34px}
+ .fa-rank{font-size:1rem}
+ .fa-mainrow .fa-form{display:none}
+ .fa-mainrow small,.fa-player>span{font-size:.67rem}
+ .fa-value strong{font-size:1.22rem}
+ .fa-name.text-button{font-size:.89rem;min-height:30px}
+ .fa-detail{margin-left:1.4rem}
+ .fa-detail summary{font-size:.77rem}
+ .fa-metrics{grid-template-columns:repeat(2,minmax(0,1fr))}
+}

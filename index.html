@@ -34,10 +34,11 @@
   </div>
   <nav aria-label="Navigation principale">
     <button id="tab-home" onclick="go('home')">Accueil</button>
-    <button id="tab-board" onclick="go('board')">Classements</button>
+    <button id="tab-board" onclick="go('board')" aria-label="Classements"><span class="nav-wide">Classements</span><span class="nav-short" aria-hidden="true">Class.</span></button>
+    <button id="tab-fa" onclick="go('fa')">Analyse FA</button>
     <button id="tab-trades" onclick="go('trades')">Trades</button>
     <button id="tab-compare" onclick="go('compare')">Comparer</button>
-    <button id="tab-data" onclick="go('data')">Données et barème</button>
+    <button id="tab-data" onclick="go('data')" aria-label="Données et barème"><span class="nav-wide">Données et barème</span><span class="nav-short" aria-hidden="true">Données</span></button>
   </nav>
 </header>
 

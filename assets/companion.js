@@ -40,16 +40,40 @@ function statusPanel(compact=false){
   return `<section class="connection ${load.state==='cached'?'stale':''}" aria-label="État des données"><div><span class="eyebrow">DONNÉES 2026–27</span><h3>${title}</h3><p>${load.state==='cached'?'Dernières données vérifiées utilisées. Échec de l’actualisation ; les chiffres peuvent être anciens.':load.state==='unavailable'?'Impossible de charger les données actuelles. Les statistiques historiques restent disponibles.':d.connection==='not-connected'?'Données de la saison actuelle en attente. Les statistiques apparaîtront après un import vérifié de saison régulière.':'Calculé à partir des statistiques brutes importées.'}</p><p class="small">${coverageDetails(d)}<br>${unknown} matchs importés non classifiés exclus<br>Postes ESPN : ${d.positions.entries.length} joueurs vérifiés · import du ${displayDate(d.positions.importedAt)}</p></div>${compact?'':`<button class="btn ghost" onclick="go('data')">Données et barème</button>`}</section>`;
 }
 let activePage='home',routeGeneration=0;
+let faMount,faOpening,faDays=7,faContext;
+const faFetch=async path=>{
+  const response=await fetch(new URL(path,document.baseURI),{signal:AbortSignal.timeout(7000)});
+  if(!response.ok)throw new Error('Données FA indisponibles');
+  return response.json();
+};
+function closeFA(){faMount?.destroy();faMount=null;}
+function showFA(generation){
+  const view=el('view');view.innerHTML='<p role="status">Chargement du calendrier FA…</p>';
+  if(!el('fa-styles')){const css=document.createElement('link');css.id='fa-styles';css.rel='stylesheet';css.href='./assets/fa.css';document.head.append(css);}
+  // No network or compute cost on other pages; reset failures for a local retry.
+  faContext??=Promise.all([import('./fa-view.mjs'),faFetch('./assets/fa-calendar.json'),faFetch('./data/fa-availability.json').catch(()=>null)]).catch(error=>{faContext=null;throw error;});
+  return faContext.then(([fa,calendar,availability])=>{
+    if(activePage!=='fa'||routeGeneration!==generation)return;
+    faMount=fa.mountFA(view,{data:currentData,calendar,availability,weights:META.scoring,initialDays:faDays,onDays:d=>faDays=d,
+      themeRow:(row,team)=>window.Courtside.color(row,team),
+      avatar:p=>{const head=window.Courtside.tradeAvatar({player_id:p.id,full_name:p.name});return head.includes('<svg')?head:window.PlayerPhotos?.portrait(p.nbaId)||head;},
+      onPlayer:p=>{if(p)openPlayer(p.id);}});
+  }).catch(()=>{
+    if(activePage!=='fa'||routeGeneration!==generation)return;
+    view.innerHTML='<section class="panel"><h2>Calendrier FA indisponible</h2><p>Le reste du Tracker est accessible.</p><button class="btn" type="button">Réessayer</button></section>';
+    view.querySelector('button').onclick=()=>go('fa');
+  });
+}
 const previousGo=go;
-go=function(page){setProfileTheme(null);activePage=page;routeGeneration++;if(page==='trades')renderTrades();else previousGo(page);['home','board','compare','trades','data'].forEach(p=>el('tab-'+p).classList.toggle('active',p===page));};
+go=function(page){setProfileTheme(null);closeFA();activePage=page;routeGeneration++;if(page==='trades')renderTrades();else if(page==='fa')faOpening=showFA(routeGeneration);else previousGo(page);['home','board','fa','compare','trades','data'].forEach(p=>el('tab-'+p).classList.toggle('active',p===page));};
 const previousHome=renderHome;
 renderHome=function(){previousHome();el('mainSearch').setAttribute('aria-label','Rechercher des joueurs NBA');const hero=el('view').querySelector('.hero');hero.insertAdjacentHTML('beforeend',`<div class="hero-actions"><button class="btn" onclick="go('trades')">Évaluer un trade</button><button class="btn ghost" onclick="go('board')">Explorer les classements</button></div>`);};
 const previousFooter=metaFooter;
 metaFooter=function(){return `<div class="scoring-badge">${scoreLabel()} · <button class="text-button" onclick="go('data')">Données et barème</button></div>`;};
 const previousPlayer=renderPlayer;
 openPlayer=async function(id){
-  id=canonicalPlayerId(id);if(id===null)return;setProfileTheme(null);
-  const generation=++routeGeneration;activePage='player';['home','board','compare','trades','data'].forEach(p=>el('tab-'+p).classList.remove('active'));el('view').innerHTML='<p role="status">Chargement du joueur…</p>';
+  id=canonicalPlayerId(id);if(id===null)return;setProfileTheme(null);closeFA();
+  const generation=++routeGeneration;activePage='player';['home','board','fa','compare','trades','data'].forEach(p=>el('tab-'+p).classList.remove('active'));el('view').innerHTML='<p role="status">Chargement du joueur…</p>';
   const player=await api(playerPath(id));if(generation!==routeGeneration)return;CURRENT=player;sortState={key:'season',dir:'asc'};renderPlayer();window.scrollTo(0,0);
 };
 // Club palettes verified on the NBA player pages on 2026-11-12.
@@ -376,7 +400,7 @@ window.addEventListener('online',networkNotice);window.addEventListener('offline
 // A one-use, tab-local snapshot protects the current view during an app update.
 // Saved scoring continues to use its original localStorage key.
 window.FantasySession={
-  capture(){return {page:activePage,playerId:CURRENT?.player_id,boardSorting,
+  capture(){return {page:activePage,playerId:CURRENT?.player_id,boardSorting,faDays,
     trade:{...tradeState,left:[...tradeState.left],right:[...tradeState.right]},compare:[...compareIds],
     controls:[...document.querySelectorAll('#view input[id],#view select[id],#view textarea[id],#navSearch')].filter(e=>!['password','file'].includes(e.type)).map(e=>({id:e.id,value:e.value,checked:e.checked})),
     details:[...document.querySelectorAll('#view details')].map(e=>e.open),focus:document.activeElement?.id,scroll:window.scrollY};},
@@ -389,10 +413,13 @@ window.FantasySession={
     if(saved.trade){tradeState.left=ids(saved.trade.left,5);tradeState.right=ids(saved.trade.right,5).filter(id=>!tradeState.left.includes(id));
       if(['season','7','14','30',...window.__DATASET.seasons].includes(saved.trade.period))tradeState.period=saved.trade.period;
       tradeState.replacement=Number.isFinite(saved.trade.replacement)?saved.trade.replacement:NaN;}
+    if([7,14].includes(saved.faDays))faDays=saved.faDays;
     if(saved.page==='player'&&valid.has(canonicalPlayerId(saved.playerId)))await openPlayer(saved.playerId);
-    else go(['home','board','compare','trades','data'].includes(saved.page)?saved.page:'home');
+    else go(['home','board','fa','compare','trades','data'].includes(saved.page)?saved.page:'home');
+    if(activePage==='fa')await faOpening;
     const restoreControls=()=>{for(const field of saved.controls||[]){const node=typeof field.id==='string'?el(field.id):null;if(!node||!node.matches('input,select,textarea')||['password','file'].includes(node.type))continue;node.value=String(field.value??'');if(typeof field.checked==='boolean')node.checked=field.checked;}};
     restoreControls();if(activePage==='board'){boardSorting=validBoardSorting(saved.boardSorting);setBoardPositions();restoreControls();await loadBoard();}
+    if(activePage==='fa')faMount?.refresh();
     if(activePage==='trades')await updateTrades();
     if(activePage==='compare')loadCompareBody();
     if(activePage==='player')renderSimilar();

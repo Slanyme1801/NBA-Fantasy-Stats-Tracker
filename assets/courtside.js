@@ -289,7 +289,7 @@ function openMatch(id){
 }
 const backButton=()=>{const b=document.createElement('button');b.type='button';b.className='court-back';b.textContent='Retour';b.hidden=!history.state?.court?.back;b.onclick=()=>history.back();return b;};
 const readRoute=()=>{
- const a=location.hash.match(/^#court\/(home|board|trades|compare|data|player|match)(?:\/([^/]+))?$/);
+ const a=location.hash.match(/^#court\/(home|board|fa|trades|compare|data|player|match)(?:\/([^/]+))?$/);
  if(!a)return null;
  try{return {p:a[1],id:a[2]?decodeURIComponent(a[2]):null};}catch{return null;}
 };

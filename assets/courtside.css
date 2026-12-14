@@ -81,7 +81,7 @@ header.top nav button.active{border-color:transparent;border-radius:0;border-bot
  header.top .brand{padding:0}
  header.top .brand-logo{width:36px;height:42px}
  header.top .brand-text{display:none}
- header.top nav{position:fixed;z-index:21;bottom:0;left:0;right:0;padding:4px max(5px,env(safe-area-inset-right)) max(4px,env(safe-area-inset-bottom)) max(5px,env(safe-area-inset-left));background:var(--panel);border-top:1px solid var(--line);display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:0}
+ header.top nav{position:fixed;z-index:21;bottom:0;left:0;right:0;padding:4px max(5px,env(safe-area-inset-right)) max(4px,env(safe-area-inset-bottom)) max(5px,env(safe-area-inset-left));background:var(--panel);border-top:1px solid var(--line);display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:0}
  header.top nav button{font-size:clamp(.68rem,2.5vw,.83rem);padding:5px 2px;line-height:1.12;white-space:normal;overflow-wrap:anywhere}
  header.top nav button.active{border:0;border-top:3px solid var(--amber);color:var(--amber)}
  main{padding:10px 12px calc(80px + env(safe-area-inset-bottom))}
@@ -654,7 +654,7 @@ body[data-profile-motion="paused"] #view .court-v36 :is(.profile-identity,.profi
  .dashboard .cs-feature-footer{order:0;padding:6px 0 0}
 }
 @media(max-width:360px){
- body[data-court-page=home] header.top nav{grid-template-columns:1fr 1.2fr .8fr 1fr 1.1fr}
+ body[data-court-page=home] header.top nav{grid-template-columns:repeat(6,minmax(0,1fr))}
  body[data-court-page=home] #tab-board{white-space:nowrap;overflow-wrap:normal}
 }
 
@@ -694,3 +694,6 @@ body[data-profile-motion="paused"] #view .court-v36 :is(.profile-identity,.profi
  .trade-player .trade-avatar{flex-basis:38px;width:38px;height:38px}
  .trade-side-total{padding:8px 9px}
 }
+
+header.top nav .nav-short{display:none}
+@media(max-width:465px){header.top nav .nav-wide{display:none}header.top nav .nav-short{display:inline}}

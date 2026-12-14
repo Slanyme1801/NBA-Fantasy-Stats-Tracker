@@ -1,0 +1,10 @@
+# Aperçu Analyse FA
+Cette branche de travail ajoute un onglet indépendant, sans modifier le collecteur, les données de saison, les portraits, les poids ou le service worker. Le code et le calendrier FA sont chargés à la première ouverture de l'onglet. En cas d’échec du calendrier, seule la vue FA affiche une erreur et un bouton de réessai.
+
+- Style : mêmes composants Courtside (titre éditorial, boutons de période, palette et couleurs de club), avec la navigation du Tracker.
+- Seuil exact AVG ≤ 28 sur les matchs joués et achevés de saison régulière, avec les mêmes compteurs et le même barème que le Tracker.
+- La période hebdomadaire va du lundi au dimanche, heure de New York. Un match déjà commencé, annulé ou reporté ne compte plus. La page affiche les lacunes des 14 derniers jours du Tracker.
+- Projection : moyenne récente (même club) pondérée avec quatre matchs équivalents à l'AVG saison, fois le nombre de matchs retenus. Le choix 7 j donne un poids double aux apparitions de cette période ; le choix 14 j pondère pareil les deux semaines. Pas de correction automatique attribuée à un coéquipier absent.
+- Le calendrier compact se régénère avec `node tools/build-fa-calendar.mjs` à partir du calendrier vérifié du dépôt (1 230 matchs réguliers, finale de Cup exclue).
+- `data/fa-availability.json` est facultatif et lu uniquement sur la page FA. Le fichier de l’aperçu est un relevé officiel du 14 décembre, pas un flux automatique. L’interface n’applique plus les statuts après la date ET du bulletin, et un forfait couvre seulement le match daté. Une absence de statut ne confirme pas une disponibilité. Les effectifs vérifiés ont une durée maximale de 72 heures ; sinon le club du dernier match importé est indiqué comme tel. Maintenir un flux officiel frais, ou conserver l’avertissement de disponibilité non vérifiée, est une décision distincte avant une mise en ligne.
+- Les profils utilisent l'identité et le lien déjà présents dans le Tracker. Les portraits viennent de son catalogue ; les joueurs non illustrés gardent des initiales. Il n'y a ni connexion ni visibilité sur l'effectif d'une ligue ESPN.
