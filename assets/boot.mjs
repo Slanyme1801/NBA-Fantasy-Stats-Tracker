@@ -3,13 +3,20 @@ import {rosterClubFor} from './rosters.mjs';
 import * as dashboard from './dashboard.mjs';
 import {loadPlayerPhotos} from './photos.mjs';
 import {loadCurrent} from './loader.mjs';
-import {reconcilePlayerAliases} from './player-aliases.mjs';
+import {reconcilePlayerAliases} from './player-aliases.mjs?ui=fa-mobile-1';
 import {createSessionPersistence} from './session.mjs';
 import {createAppUpdates} from './updates.mjs';
 import {withRequestTimeout} from './request-timeout.mjs';
 window.AppUpdates=createAppUpdates();
+// Match the document's shell URLs, including the preloads, rather than reusing stale scripts.
+const shellRevision=new URL(import.meta.url).searchParams.get('ui');
+const shellURL=src=>{
+  const url=new URL(src,document.baseURI);
+  if(shellRevision)url.searchParams.set('ui',shellRevision);
+  return url;
+};
 const script = src => new Promise((resolve,reject)=>{
-  const element=document.createElement('script'); element.src=src; element.onload=resolve; element.onerror=reject; document.body.append(element);
+  const element=document.createElement('script'); element.src=shellURL(src); element.onload=resolve; element.onerror=reject; document.body.append(element);
 });
 try {
   const pendingPhotos=loadPlayerPhotos();

@@ -497,7 +497,7 @@ if(vv){
  document.addEventListener('focusin',keyboard);
  document.addEventListener('focusout',()=>requestAnimationFrame(keyboard));
 }
-window.Courtside={color:theme,artId:profileArt,home,placeHomeScores,board,profile,tradeUI,tradeVerdict,tradeAvatar,fallbackSearch,matchTeam,editorialLayout,editorialSlide,hasDirectRoute:()=>!!readRoute(),async initialRoute(){
+window.Courtside={openFA(){if(!ready||typeof window.openTrackerFA!=='function')return false;const recovery=el('fa-recovery');if(recovery)recovery.hidden=true;window.openTrackerFA();return true;},color:theme,artId:profileArt,home,placeHomeScores,board,profile,tradeUI,tradeVerdict,tradeAvatar,fallbackSearch,matchTeam,editorialLayout,editorialSlide,hasDirectRoute:()=>!!readRoute(),async initialRoute(){
  const direct=readRoute(), p=activePage==='player'?'player':activePage;
  const r=direct||{p,id:p==='player'?CURRENT?.player_id:null};
  if(r.p==='player'&&window.CurrentLoad.aliases?.has(r.id))r.id=canonicalPlayerId(r.id);

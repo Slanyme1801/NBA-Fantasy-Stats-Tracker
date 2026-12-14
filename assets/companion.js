@@ -64,8 +64,9 @@ function showFA(generation){
     view.querySelector('button').onclick=()=>go('fa');
   });
 }
+window.openTrackerFA=()=>go('fa');
 const previousGo=go;
-go=function(page){setProfileTheme(null);closeFA();activePage=page;routeGeneration++;if(page==='trades')renderTrades();else if(page==='fa')faOpening=showFA(routeGeneration);else previousGo(page);['home','board','fa','compare','trades','data'].forEach(p=>el('tab-'+p).classList.toggle('active',p===page));};
+go=function(page){setProfileTheme(null);closeFA();activePage=page;routeGeneration++;if(page==='trades')renderTrades();else if(page==='fa')faOpening=showFA(routeGeneration);else previousGo(page);['home','board','fa','compare','trades','data'].forEach(p=>el('tab-'+p)?.classList.toggle('active',p===page));};
 const previousHome=renderHome;
 renderHome=function(){previousHome();el('mainSearch').setAttribute('aria-label','Rechercher des joueurs NBA');const hero=el('view').querySelector('.hero');hero.insertAdjacentHTML('beforeend',`<div class="hero-actions"><button class="btn" onclick="go('trades')">Évaluer un trade</button><button class="btn ghost" onclick="go('board')">Explorer les classements</button></div>`);};
 const previousFooter=metaFooter;
@@ -73,7 +74,7 @@ metaFooter=function(){return `<div class="scoring-badge">${scoreLabel()} · <but
 const previousPlayer=renderPlayer;
 openPlayer=async function(id){
   id=canonicalPlayerId(id);if(id===null)return;setProfileTheme(null);closeFA();
-  const generation=++routeGeneration;activePage='player';['home','board','fa','compare','trades','data'].forEach(p=>el('tab-'+p).classList.remove('active'));el('view').innerHTML='<p role="status">Chargement du joueur…</p>';
+  const generation=++routeGeneration;activePage='player';['home','board','fa','compare','trades','data'].forEach(p=>el('tab-'+p)?.classList.remove('active'));el('view').innerHTML='<p role="status">Chargement du joueur…</p>';
   const player=await api(playerPath(id));if(generation!==routeGeneration)return;CURRENT=player;sortState={key:'season',dir:'asc'};renderPlayer();window.scrollTo(0,0);
 };
 // Club palettes verified on the NBA player pages on 2026-11-12.

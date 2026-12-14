@@ -17,13 +17,13 @@
 <link rel="stylesheet" href="./assets/dashboard.css">
 
 
-<link rel="stylesheet" href="./assets/courtside.css" id="court-theme-sheet">
-<link rel="preload" href="./assets/legacy.js" as="script">
-<link rel="preload" href="./assets/adapter.js" as="script">
-<link rel="preload" href="./assets/app.js" as="script">
-<link rel="preload" href="./assets/companion.js" as="script">
-<link rel="preload" href="./assets/dashboard.js" as="script">
-<link rel="preload" href="./assets/courtside.js" as="script">
+<link rel="stylesheet" href="./assets/courtside.css?ui=fa-mobile-1" id="court-theme-sheet">
+<link rel="preload" href="./assets/legacy.js?ui=fa-mobile-1" as="script">
+<link rel="preload" href="./assets/adapter.js?ui=fa-mobile-1" as="script">
+<link rel="preload" href="./assets/app.js?ui=fa-mobile-1" as="script">
+<link rel="preload" href="./assets/companion.js?ui=fa-mobile-1" as="script">
+<link rel="preload" href="./assets/dashboard.js?ui=fa-mobile-1" as="script">
+<link rel="preload" href="./assets/courtside.js?ui=fa-mobile-1" as="script">
 </head>
 <body>
 <header class="top">
@@ -35,16 +35,17 @@
   <nav aria-label="Navigation principale">
     <button id="tab-home" onclick="go('home')">Accueil</button>
     <button id="tab-board" onclick="go('board')" aria-label="Classements"><span class="nav-wide">Classements</span><span class="nav-short" aria-hidden="true">Class.</span></button>
-    <button id="tab-fa" onclick="go('fa')">Analyse FA</button>
+    <button id="tab-fa" type="button" onclick="if (!window.Courtside?.openFA?.()) document.getElementById('fa-recovery').hidden=false">Analyse FA</button>
     <button id="tab-trades" onclick="go('trades')">Trades</button>
     <button id="tab-compare" onclick="go('compare')">Comparer</button>
     <button id="tab-data" onclick="go('data')" aria-label="Données et barème"><span class="nav-wide">Données et barème</span><span class="nav-short" aria-hidden="true">Données</span></button>
   </nav>
 </header>
 
+<p id="fa-recovery" class="panel" hidden role="status">Analyse FA ne peut pas s’ouvrir avec cette version. <a href="./reparer.html">Réparer l’affichage</a></p>
 <main id="view"><p role="status">Chargement des données vérifiées…</p></main>
 
 
-<script type="module" src="./assets/boot.mjs"></script>
+<script type="module" src="./assets/boot.mjs?ui=fa-mobile-1"></script>
 </body>
 </html>
