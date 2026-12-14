@@ -1,12 +1,12 @@
 {
   "version": 1,
-  "updatedAt": "2026-11-14",
+  "updatedAt": "2026-12-14",
   "scope": {
     "targetCount": 341,
     "description": "200 meilleurs joueurs par moyenne fantasy pondérée sur 2021-22 à 2025-26, plus effectifs actuels 2026-27 POR PHX GSW OKC MIN MIL NOP MIA ; effectif des rookies actifs NBA 2026–27 ajouté le 12 novembre 2026",
     "status": "partial",
-    "coveredCount": 271,
-    "transparentCount": 268,
+    "coveredCount": 273,
+    "transparentCount": 270,
     "selectionConstraint": "Tête sans maillot visible, tenue civile ou club actuel vérifié ; exceptions choisies explicitement par l’utilisateur documentées individuellement."
   },
   "players": {
@@ -2660,25 +2660,32 @@
     "1629632": {
       "nbaId": 1629632,
       "name": "Coby White",
-      "path": "assets/player-photos/1629632-expressive-head.png",
-      "alt": "Visage de Coby White, bouche entrouverte et regard levé vers le panier, sans maillot visible",
+      "path": "assets/player-photos/1629632-original-head.png",
+      "alt": "Portrait de Coby White, visage seul sur fond transparent",
       "source": "https://commons.wikimedia.org/wiki/File:White_with_the_Chicago_Bulls_on_January_2022.jpg",
-      "originalUrl": "https://live.staticflickr.com/65535/51794145315_413cb9da18_o.jpg",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/7/77/White_with_the_Chicago_Bulls_on_January_2022.jpg",
       "author": "All-Pro Reels",
       "license": "CC BY-SA 2.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
-      "rightsStatus": "Photo All-Pro Reels sur Flickr sous CC BY-SA 2.0, vérifiée par Commons. Adaptation sous la même licence avec attribution.",
+      "rightsStatus": "Photo source sous CC BY-SA 2.0. Autorisation et crédit indiqués sur la fiche source.",
       "mime": "image/png",
       "transparent": true,
-      "width": 1312,
-      "height": 1199,
-      "sha256": "508fe296c0ab17caa62a3b4a333f71d69421e9dc536dceae08b5738c38d84859",
-      "transformations": "Extraction du visage et des cheveux par imagegen depuis le véritable original Flickr du 1er janvier 2022. Retrait du fond, corps et ancien maillot Bulls. Texture et détails réinterprétés par IA ; petit bas de mâchoire conservé, pas une restitution pixel exacte.",
-      "selection": "Expression réelle bouche entrouverte et regard vers le panier. Contrôle secondaire requis sur les bordures cheveux et mâchoire (frange colorée ponctuelle possible).",
+      "width": 428,
+      "height": 452,
+      "sha256": "53207ac59264e3200f177ee4a111b8472c46abf6e0a3d21fe8c5cd35feac598b",
+      "transformations": "Recadrage et masque de détourage tracé à la main, sans génération ni retouche. Les pixels visibles conservent exactement le RGB du fichier source.",
+      "selection": "Archive Chicago, 1er janvier 2022 : visage de Coby White au premier plan.",
+      "displayBounds": [
+        11,
+        15,
+        412,
+        425
+      ],
       "clubAudit": {
-        "date": "2026-11-12",
+        "date": "2026-12-14",
         "status": "head-only-no-jersey",
-        "source": "Photo historique Bulls ; aucune tenue visible dans adaptation."
+        "currentTeam": "CHA",
+        "source": "https://commons.wikimedia.org/wiki/File:White_with_the_Chicago_Bulls_on_January_2022.jpg"
       }
     },
     "1629636": {
@@ -7514,6 +7521,68 @@
         "date": "2026-11-14",
         "status": "head-only-no-jersey",
         "source": "https://commons.wikimedia.org/wiki/File:Jared_McCain_Duke_v._Michigan_State.jpg"
+      }
+    },
+    "1642865": {
+      "nbaId": 1642865,
+      "name": "Yaxel Lendeborg",
+      "path": "assets/player-photos/1642865-yaxel-lendeborg.png",
+      "alt": "Portrait de Yaxel Lendeborg, visage seul sur fond transparent",
+      "source": "https://commons.wikimedia.org/wiki/File:20260211_Yaxel_Lendeborg_05.jpg",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/8/8e/20260211_Yaxel_Lendeborg_05.jpg",
+      "author": "TonyTheTiger",
+      "license": "CC0 1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "rightsStatus": "Photo source sous CC0 1.0. Autorisation et crédit indiqués sur la fiche source.",
+      "mime": "image/png",
+      "transparent": true,
+      "width": 570,
+      "height": 670,
+      "sha256": "62778b0e43d78cff1318590d34a2e95ff8fc68c8237c77675e6c784900aed87a",
+      "transformations": "Recadrage et masque de détourage tracé à la main, sans génération ni retouche. Les pixels visibles conservent exactement le RGB du fichier source.",
+      "selection": "Archive universitaire, Michigan, 11 février 2026.",
+      "displayBounds": [
+        69,
+        21,
+        466,
+        633
+      ],
+      "clubAudit": {
+        "date": "2026-12-14",
+        "status": "head-only-no-jersey",
+        "currentTeam": "GSW",
+        "source": "https://commons.wikimedia.org/wiki/File:20260211_Yaxel_Lendeborg_05.jpg"
+      }
+    },
+    "1642892": {
+      "nbaId": 1642892,
+      "name": "Bennett Stirtz",
+      "path": "assets/player-photos/1642892-stirtz-head-manual.png",
+      "alt": "Portrait de Bennett Stirtz, visage seul sur fond transparent",
+      "source": "https://commons.wikimedia.org/wiki/File:Bennett_Stirtz.jpg",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b2/Bennett_Stirtz.jpg",
+      "author": "TigerNet.com / Merrell Mann",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "rightsStatus": "Photo source sous CC BY 4.0. Autorisation et crédit indiqués sur la fiche source.",
+      "mime": "image/png",
+      "transparent": true,
+      "width": 560,
+      "height": 780,
+      "sha256": "18e5887db90bbdc0231a1395d7b4553cc2f6b896eadf2e67b3d5031f3a6a9997",
+      "transformations": "Recadrage et masque de détourage tracé à la main, sans génération ni retouche. Les pixels visibles conservent exactement le RGB du fichier source.",
+      "selection": "Archive universitaire, Iowa, 20 mars 2026 : sujet identifié par son panneau nominatif.",
+      "displayBounds": [
+        31,
+        24,
+        512,
+        724
+      ],
+      "clubAudit": {
+        "date": "2026-12-14",
+        "status": "head-only-no-jersey",
+        "currentTeam": "OKC",
+        "source": "https://commons.wikimedia.org/wiki/File:Bennett_Stirtz.jpg"
       }
     }
   }

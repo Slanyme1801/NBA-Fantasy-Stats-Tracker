@@ -62,3 +62,26 @@ test('carousel reserves identical transparent slots and aligns different ratios 
 });
 
  test('user-provided portraits display honest credits without fabricated or empty links',()=>{const p={nbaId:123,path:'assets/player-photos/123-user.png',provenance:'user-provided',source:'',licenseUrl:'',license:'Licence originale non communiquée',author:'Photographe non communiqué',name:'Test',width:100,height:100};const api=createPlayerPhotos({players:{123:p}});assert.equal(api.count,1);assert.match(api.portrait(123),/image fournie par l’utilisateur/);assert.match(api.credits(),/Image fournie par l’utilisateur/);assert.doesNotMatch(api.credits(),/href=""/);assert.equal(createPlayerPhotos({players:{123:{...p,provenance:undefined}}}).count,0);assert.equal(createPlayerPhotos({players:{123:{...p,source:'javascript:bad'}}}).count,0);});
+
+test('the three approved manual portraits use exact NBA IDs, PNGs and consistent framing',async()=>{
+ const {createHash}=await import('node:crypto');
+ const source=await fs.readFile(new URL('../assets/courtside.js',import.meta.url),'utf8');
+ const marker='const portraitFraming=';
+ const start=source.indexOf(marker)+marker.length;
+ const framing=JSON.parse(source.slice(start,source.indexOf(';\n',start)));
+ const api=createPlayerPhotos(manifest);
+ for(const [id,name] of [[1629632,'Coby White'],[1642865,'Yaxel Lendeborg'],[1642892,'Bennett Stirtz']]){
+  const p=manifest.players[id];
+  assert.equal(p.name,name);
+  assert.equal(p.nbaId,id);
+  assert.equal(p.transparent,true);
+  assert.equal(p.clubAudit.status,'head-only-no-jersey');
+  assert.match(p.transformations,/tracé à la main/);
+  assert.deepEqual(framing[id],[p.path,p.alt,p.width,p.height,p.displayBounds]);
+  assert.ok(api.portrait(id).includes(p.path));
+  const bytes=await fs.readFile(new URL('../'+p.path,import.meta.url));
+  assert.equal(bytes[25],6);
+  assert.equal(createHash('sha256').update(bytes).digest('hex'),p.sha256);
+ }
+ assert.notEqual(manifest.players[1629632].path,'assets/player-photos/1629632-expressive-head.png');
+});
