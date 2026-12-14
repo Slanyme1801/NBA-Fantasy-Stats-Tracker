@@ -2,7 +2,8 @@ import {test} from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs/promises';
 import {analyseFA,faWeek,faClub} from '../assets/fa-analysis.mjs';
-import {DEFAULT_SCORING} from '../assets/core.mjs';
+import {DEFAULT_SCORING,fantasyPoints} from '../assets/core.mjs';
+import {reconcilePlayerAliases} from '../assets/player-aliases.mjs';
 
 const stamp = '2026-12-14T12:34:00Z';
 const game=(id,start,extra={})=>({id,start,status:'finished',type:'regular',statsState:'available',home:{id:1,code:'GS'},away:{id:2,code:'PHX'},...extra});
@@ -62,4 +63,30 @@ test('compiled calendar reconciles 1230 unique regular-season games',async()=>{
   const s=JSON.parse(await fs.readFile(new URL('../assets/fa-calendar.json',import.meta.url),'utf8'));
   assert.equal(s.games.length,1230);
   assert.equal(new Set(s.games.map(([d,,h,a])=>[d,h,a].join('/'))).size,1230);
+});
+
+test('exact verified Reaves alias keeps all played rows and applies the FA ceiling to both windows',()=>{
+  const fragments=[23,43,20,25], mapped=[38,...Array(13).fill(41)];
+  const games=[...fragments,...mapped].map((_,i)=>game(i+101,new Date(Date.UTC(2026,i<4?11:10,i<4?i+2:i+6,3)).toISOString(),
+    {home:{id:1,code:'LAL'},away:{id:2,code:'PHX'}}));
+  const d={schemaVersion:2,season:'2026-27',provider:'Highlightly',games,positions:{entries:[]},
+    players:[{providerId:46,nbaId:null,name:'Austin Reaves'},{providerId:60997922,nbaId:1630559,name:'Austin Reaves'},{nbaId:9,name:'Exact 28'}],
+    lines:[...fragments.map((pts,i)=>line(i+101,null,pts,{providerId:46,playerKey:'highlightly:46'})),
+      ...mapped.map((pts,i)=>line(i+105,1630559,pts,{providerId:60997922,playerKey:'highlightly:60997922'})),line(101,9,28)]};
+  for(const days of [7,14]){
+    const split=run({days},d).candidates.find(p=>p.id==='highlightly:46');
+    assert.equal(split?.avg,27.75);
+  }
+  const {data:fixed,aliases,issues}=reconcilePlayerAliases(d);
+  const combined=fixed.lines.filter(row=>row.nbaId===1630559);
+  assert.equal(aliases.get('highlightly:46'),1630559);
+  assert.deepEqual(issues,[]);
+  assert.equal(fixed.lines.length,d.lines.length);
+  assert.equal(combined.length,18);
+  assert.equal(new Set(combined.map(row=>row.gameId)).size,18);
+  assert.equal(combined.reduce((sum,row)=>sum+fantasyPoints(row.stats),0),682);
+  assert.ok(d.lines.some(row=>row.providerId===46));
+  for(const days of [7,14]){
+    assert.deepEqual(run({days},fixed).candidates.map(p=>[p.id,p.avg]),[[9,28]]);
+  }
 });

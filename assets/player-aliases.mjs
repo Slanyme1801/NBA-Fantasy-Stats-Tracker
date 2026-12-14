@@ -49,6 +49,7 @@ const verified = [
   {from:43, to:66498107, nbaId:1631117, name:"Walker Kessler"},
   {from:44, to:58613537, nbaId:1629680, name:"Matisse Thybulle"},
   {from:45, to:59180177, nbaId:1629029, name:"Luka Doncic"},
+  {from:46, to:60997922, nbaId:1630559, name:"Austin Reaves"},
   {from:47, to:64172222, nbaId:1629020, name:"Jarred Vanderbilt"},
   {from:48, to:64179767, nbaId:1630572, name:"Sandro Mamukelashvili"},
   {from:49, to:64168232, nbaId:1629012, name:"Collin Sexton"},

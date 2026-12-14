@@ -21,11 +21,16 @@ test('verified projection preserves raw data, all games and every original box c
   assert.equal(data.games,raw.games);
   assert.equal(data.lines.length,raw.lines.length);
   assert.equal(data.positions,raw.positions);
-  assert.equal(documented.length,389);
+  assert.equal(documented.length,390);
   assert.equal(byFrom.size,pairs.length);
   assert.equal(new Set(pairs.map(([,to])=>to)).size,pairs.length,'no target receives multiple secondary keys');
   assert.equal(new Set(pairs.map(([, ,id])=>id)).size,pairs.length);
-  assert.equal(data.players.length,raw.players.length-pairs.length);
+  // The older release already has Reaves' canonical ID, but 46 first occurs later.
+  assert.equal(raw.players.some(p=>p.providerId===46),false);
+  assert.equal(raw.players.some(p=>p.providerId===60997922&&p.nbaId===1630559),true);
+  const presentSecondary=pairs.filter(([from])=>raw.players.some(p=>p.providerId===from)).length;
+  assert.equal(presentSecondary,pairs.length-1);
+  assert.equal(data.players.length,raw.players.length-presentSecondary);
   assert.deepEqual(issues,[]);
   assert.deepEqual([...aliases],pairs.map(([a,,id])=>[`highlightly:${a}`,id]));
   validateSeason(data,ids);

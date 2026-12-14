@@ -410,3 +410,13 @@ Excluded from automatic reconciliation: Deni Avdija (the dedicated profile is to
 | Zion Williamson | 1629627 | 303 → 65935487 | [Box score 0022600293](https://www.nba.com/game/0022600293/box-score) |
 | Zuby Ejiofor | 1643544 | 339 → 76594997 | [Box score 0022600043](https://www.nba.com/game/cha-vs-atl-0022600043/box-score) |
 | Zyon Pullin | 1642389 | 68 → 68895752 | [Box score 0022600291](https://www.nba.com/game/0022600291/box-score) |
+
+## Austin Reaves · December 14
+
+The season release `2026-27-da50d7480c9608d4` splits NBA player 1630559 across Highlightly keys 46 and 60997922. The four played rows on key 46 match Austin Reaves, No. 15, and all 12 imported scoring counters on the official Lakers scorer sheets for [November 27](https://statsdmz.nba.com/pdfs/20261127/20261127_LALSAS.pdf), [November 29](https://statsdmz.nba.com/pdfs/20261129/20261129_LALMEM.pdf), [November 30](https://statsdmz.nba.com/pdfs/20261130/20261130_LALHOU.pdf) and [December 2](https://statsdmz.nba.com/pdfs/20261202/20261202_LALNOP.pdf). The imported minutes are rounded. There is no same-game overlap with the 14 played rows on key 60997922. Together, the 18 distinct played games total 682 fantasy points (37.89 AVG under default weights), not 27.75. This is the Tracker's verified sample, not an assertion of season completeness.
+
+Apply only the exact season-scoped alias 46 → 60997922 (NBA ID 1630559), after raw release validation. The canonical profile retains all 18 games, and Analyse FA excludes Reaves in both form windows under default weights. No counters, scoring, release, or collector changes.
+
+| Player | NBA ID | Secondary → canonical | NBA anchor |
+| --- | --- | --- | --- |
+| Austin Reaves | 1630559 | 46 → 60997922 | [Box score 0022600332](https://www.nba.com/game/lal-vs-nop-0022600332/box-score) |
