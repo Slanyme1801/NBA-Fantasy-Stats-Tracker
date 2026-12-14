@@ -1,10 +1,12 @@
 name: Backfill and refresh Highlightly season
 on:
   schedule:
-    - cron: '17 9 * * *'
+    - cron: '23 9 * * *'
+      timezone: 'Etc/UTC'
     # Fallback opportunities only: the durable UTC reservation still permits
     # at most one collection, including when the primary schedule starts late.
-    - cron: '47 10,12,14 * * *'
+    - cron: '41 11,13,15,18,21 * * *'
+      timezone: 'Etc/UTC'
   workflow_dispatch:
     inputs:
       validation_only:
@@ -37,6 +39,11 @@ jobs:
           REPOSITORY: ${{ github.repository }}
         run: |
           gh api "repos/$REPOSITORY/pages" --jq 'select(.build_type == "legacy" and .source.branch == "main" and .source.path == "/") | .source.branch' | grep -qx main
+      - name: Record configured schedule and actual UTC runner time
+        env:
+          CONFIGURED_CRON: ${{ github.event.schedule }}
+        run: |
+          echo "Event: $GITHUB_EVENT_NAME; cron: ${CONFIGURED_CRON:-not-scheduled}; attempt: $GITHUB_RUN_ATTEMPT; runner UTC: $(date -u +%FT%TZ)" | tee -a "$GITHUB_STEP_SUMMARY"
       - name: Check whether the UTC budget is already reserved
         id: budget
         if: github.event_name != 'workflow_dispatch' || !inputs.validation_only

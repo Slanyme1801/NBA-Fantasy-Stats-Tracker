@@ -6,7 +6,7 @@ Cela ne garantit pas l'absence de maintenance ou de panne.
 
 ## Ce qui fonctionne seul
 
-- Collecte : 09:17 UTC, occasions de secours à 10:47, 12:47 et 14:47.
+- Collecte : 09:23 UTC, occasions de secours à 11:41, 13:41, 15:41, 18:41 et 21:41.
 - Au plus une réservation de 90 appels par jour UTC, y compris après une panne.
   Une réservation n'est pas un nombre d'appels réellement consommés.
 - Reprise le lendemain depuis les checkpoints normalisés conservés.

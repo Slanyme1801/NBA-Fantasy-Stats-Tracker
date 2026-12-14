@@ -187,9 +187,9 @@ Pour une machine persistante, conserver `.local/` en privé. Pour un futur runne
 
 Le rapport privé `.local/highlightly-daily-report.json` distingue tentative, échec, candidat collecté et publication locale. Il garde `deployed: false`, car un succès local ne prouve pas une mise en ligne. Si les sources restent partielles, une exécution quotidienne améliore la fraîcheur de l’échantillon mais ne garantit pas la couverture de toute la NBA.
 
-### Workflow GitHub Actions : 09:17 UTC
+### Workflow GitHub Actions : 09:23 UTC
 
-`.github/workflows/highlightly-daily.yml` définit le cron `17 9 * * *` et une exécution manuelle. Il n’est autorisé à travailler que sur `main` et si la variable de dépôt `HIGHLIGHTLY_DAILY_ENABLED` vaut exactement `true`. Le secret `HIGHLIGHTLY_API_KEY` est obligatoire. La présence du fichier n’est pas une preuve que ces réglages, le secret ou une première exécution sont en place. Les horaires Actions peuvent être retardés par GitHub.
+`.github/workflows/highlightly-daily.yml` définit le cron `23 9 * * *` en `Etc/UTC` et une exécution manuelle. Il n’est autorisé à travailler que sur `main` et si la variable de dépôt `HIGHLIGHTLY_DAILY_ENABLED` vaut exactement `true`. Le secret `HIGHLIGHTLY_API_KEY` est obligatoire. La présence du fichier n’est pas une preuve que ces réglages, le secret ou une première exécution sont en place. Les horaires Actions peuvent être retardés par GitHub.
 
 Avant tout appel fournisseur, le workflow **commite et pousse** une réservation complète de 90 appels dans `.github/highlightly-quota.json`. Ce petit état public ne contient que la journée UTC, l’ID du run, la date et le budget réservé. Toute deuxième tentative le même jour est refusée, même après échec, annulation ou interruption. La réservation n’est jamais réduite en fonction du nombre réel d’appels ; elle protège donc aussi une consommation impossible à reconstruire après crash. Une journée suivante peut réserver un nouveau budget. Les démarrages manuels à partir de 23:00 UTC sont refusés afin que le timeout de quarante-cinq minutes ne traverse pas minuit. Une réservation corrompue/future bloque le travail. Un push rejeté avant réservation interdit la collecte ; un push rejeté après collecte conserve l’ancienne version publique et la réservation. Ne pas effacer ce fichier pour forcer un retry.
 
@@ -197,7 +197,7 @@ Le runner éphémère reconstruit les identités et classifications uniquement d
 
 Le workflow conserve le mode Pages existant `legacy`, branche `main`, chemin `/`. Il le vérifie avant collecte et refuse une configuration différente au lieu de la changer. Comme le push `GITHUB_TOKEN` ne garantit pas un déclenchement Pages, il appelle explicitement [Request a GitHub Pages build](https://docs.github.com/en/rest/pages/pages#request-a-github-pages-build), `POST /repos/{owner}/{repo}/pages/builds`, avec la permission `pages: write`. Il contrôle ensuite que le build réussi concerne exactement le commit publié, dans une limite de dix minutes. Aucun nouvel artifact de déploiement n’est créé ; Jekyll conserve les exclusions existantes de `.local`, secrets, outils et configurations.
 
-Si les règles de branche refusent les commits du bot, le job échoue sans contourner ces règles. L’activation demande donc aussi de vérifier les permissions du bot et le premier build. Ne marquer `refreshSchedule.verified` qu’après cette vérification réelle. La confirmation de fréquence devra distinguer « planifié à 09:17 UTC » de « première actualisation et déploiement vérifiés ».
+Si les règles de branche refusent les commits du bot, le job échoue sans contourner ces règles. L’activation demande donc aussi de vérifier les permissions du bot et le premier build. Ne marquer `refreshSchedule.verified` qu’après cette vérification réelle. La confirmation de fréquence devra distinguer « planifié à 09:23 UTC » de « première actualisation et déploiement vérifiés ».
 
 #### Amorçage du 10 novembre et validation sans API
 
@@ -287,3 +287,13 @@ planifié effectivement exécuté pourra confirmer ce chemin automatique en prod
 ### Reviewed NBA final box: Sacramento at Golden State (November 25, 2026 ET)
 
 Game `1589809` / NBA `0022600062` was restored from the [NBA official final scorer's report](https://statsdmz.nba.com/pdfs/20261125/20261125_SACGSW.pdf), after the provider's box score failed counter validation. The PDF SHA-256 is `5f3becdd0afc58238ff418bd21a580b67042697460e40371caeb880f286726bf`. The 21 played lines and six explicit DNPs were reconciled against the team columns and the 129–110 final, with existing player keys and the release's whole-minute precision. No inactive or unlisted player was inferred to have played. The public game records the official source; subsequent provider collection retains this reviewed sheet instead of attempting to replace it. The daily quota and the existing private checkpoint are not changed by this manual release. Normal runner setup selects the newer verified release over the older checkpoint.
+
+### Réenregistrement du calendrier le 14 décembre 2026
+
+Le calendrier actif est déclaré en `Etc/UTC` et propose 09:23 puis 11:41,
+13:41, 15:41, 18:41 et 21:41. Le workflow journalise l’expression reçue
+de GitHub et l’heure UTC réelle du runner. Les déclenchements observés
+avant 09:00 continuent de s’arrêter avant toute réservation ou collecte.
+Les relances n’autorisent jamais une deuxième réservation. GitHub peut
+retarder ou ignorer un événement ; attendre une première collecte avec
+publication vérifiée avant de conclure que le chemin planifié a repris.

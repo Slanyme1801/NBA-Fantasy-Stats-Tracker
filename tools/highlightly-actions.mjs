@@ -35,7 +35,7 @@ export function runnerInputs(snapshot,verifiedIdentities=null){
   if(snapshot.provider!=='Highlightly'||snapshot.publicationPolicy!=='authorized-public-normalized'||snapshot.publicationAuthorization?.scope!=='normalized-fantasy-stats')throw new Error('An authorized public Highlightly snapshot is required');
   const authorization={provider:'Highlightly',season:'2026-27',publicationAllowed:true,publicDatasetAllowed:true,approvedBy:'repository-owner',publicScope:'normalized-fantasy-stats',confirmedAt:snapshot.publicationAuthorization.confirmedAt,source:'Owner attestation recorded in the validated public snapshot'};
   // Carry only previously verified scheduling metadata, never infer activation from YAML presence.
-  if(snapshot.refreshSchedule?.configured===true&&snapshot.refreshSchedule?.verified===true)authorization.refreshSchedule={...snapshot.refreshSchedule,description:'Daily attempt at 09:17 UTC, with fallback checks at 10:47, 12:47 and 14:47 UTC; at most one reserved collection per UTC day. Verified partial dataset only; GitHub Actions may run late or skip scheduled events.'};
+  if(snapshot.refreshSchedule?.configured===true&&snapshot.refreshSchedule?.verified===true)authorization.refreshSchedule={...snapshot.refreshSchedule,description:'Daily attempt at 09:23 UTC, with fallback checks at 11:41, 13:41, 15:41, 18:41 and 21:41 UTC; at most one reserved collection per UTC day. Verified partial dataset only; GitHub Actions may run late or skip scheduled events.'};
   const candidate=migrateHighlightlySeason(bootstrapPrivateSnapshot(snapshot,authorization));
   const players=[...candidate.players];
   if(verifiedIdentities!==null){
