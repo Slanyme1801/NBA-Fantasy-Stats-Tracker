@@ -5,6 +5,13 @@ import {COUNTERS, playerKeyFor} from './core.mjs';
 const season = '2026-27';
 // Drive the audit from docs/verified-player-aliases.md.
 const verified = [
+  // December 14–15 backfill: official boxes confirm the returned-player fragments.
+  {from:31, to:60692, nbaId:201939, name:"Stephen Curry"},
+  {from:300, to:66477842, nbaId:1630590, name:"Scotty Pippen Jr."},
+  {from:341, to:66483437, nbaId:1630596, name:"Evan Mobley"},
+  {from:408, to:58613522, nbaId:1627749, name:"Dejounte Murray"},
+  {from:419, to:60996107, nbaId:1628374, name:"Lauri Markkanen"},
+  {from:420, to:64170482, nbaId:1628991, name:"Jaren Jackson Jr."},
   {from:208, to:66483557, nbaId:1630595, name:'Cade Cunningham'},
   {from:377, to:76563422, nbaId:1641705, name:'Victor Wembanyama'},
   {from:111, to:45495722, nbaId:203507, name:'Giannis Antetokounmpo'},

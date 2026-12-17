@@ -12,7 +12,11 @@ const firstFour=[[208,66483557,1630595],[377,76563422,1641705],[111,45495722,203
 const docs=readFileSync(new URL('../docs/verified-player-aliases.md',import.meta.url),'utf8').split('## Whole-ranking verification')[1];
 const documented=[...docs.matchAll(/^\| [^|]+ \| (\d+) \| (\d+) → (\d+) \| \[Box score 00226\d{5}\]\(https:\/\/www\.nba\.com\/game\/[^ )]+\/box-score\) \|$/gm)]
   .map(([,id,a,b])=>[+a,+b,+id]).sort((x,y)=>x[0]-y[0]);
+// These December aliases already resolve canonical IDs in the November fixture,
+// even though their secondary player fragments were not yet present.
+const december=[[31,60692,201939],[300,66477842,1630590],[341,66483437,1630596],[408,58613522,1627749],[419,60996107,1628374],[420,64170482,1628991]];
 const pairs=[...firstFour,...documented];
+const expectedAliases=[...december,...pairs].map(([from,,id])=>['highlightly:'+from,id]);
 const byFrom=new Map(pairs.map(pair=>[pair[0],pair]));
 const asOf='2026-11-25T21:44:14Z';
 test('verified projection preserves raw data, all games and every original box counter',()=>{
@@ -32,7 +36,8 @@ test('verified projection preserves raw data, all games and every original box c
   assert.equal(presentSecondary,pairs.length-1);
   assert.equal(data.players.length,raw.players.length-presentSecondary);
   assert.deepEqual(issues,[]);
-  assert.deepEqual([...aliases],pairs.map(([a,,id])=>[`highlightly:${a}`,id]));
+  assert.deepEqual([...aliases],expectedAliases);
+  assert.ok(december.every(([from])=>raw.players.every(p=>p.providerId!==from)));
   validateSeason(data,ids);
   for(const [i,l] of raw.lines.entries()){
     const p=byFrom.get(l.providerId), actual=data.lines[i];

@@ -30,7 +30,9 @@ test('next provider inventory preserves official lines and never fetches the sam
   const reference=data.games.filter(isReviewedOfficialBox);
   const picked=[reference[0],reference.at(-1)];assert(picked.every(Boolean));
   const latest=Math.max(...picked.map(game=>Date.parse(game.start)));
-  const dayUTC=new Date(latest+86_400_000).toISOString().slice(0,10);
+  // The simulated next collection must also follow the published snapshot.
+  const baseline=Math.max(latest,Date.parse(candidate.updatedAt));
+  const dayUTC=new Date(baseline+86_400_000).toISOString().slice(0,10);
   const now=Date.parse(dayUTC+'T09:17:00Z');
   const raw=picked.map((game,i)=>({...game,id:i===0?game.id:1940001+i,type:'unknown',classification:null,statsState:'not-fetched',
     nbaGameId:undefined,boxScoreSource:undefined}));

@@ -420,3 +420,16 @@ Apply only the exact season-scoped alias 46 → 60997922 (NBA ID 1630559), after
 | Player | NBA ID | Secondary → canonical | NBA anchor |
 | --- | --- | --- | --- |
 | Austin Reaves | 1630559 | 46 → 60997922 | [Box score 0022600332](https://www.nba.com/game/lal-vs-nop-0022600332/box-score) |
+
+## December 16 backfill review
+
+These six played fragments were confirmed against the official box for the same player and team. No same-game played overlaps or raw release edits.
+
+| Player | NBA ID | Secondary → canonical | Source |
+| --- | --- | --- | --- |
+| Stephen Curry | 201939 | 31 → 60692 | [1754919](https://www.nba.com/grizzlies/game/0022600361-warriors-vs-grizzlies-memphis-tn-12-14-2026) |
+| Scotty Pippen Jr. | 1630590 | 300 → 66477842 | [1754919](https://www.nba.com/grizzlies/game/0022600361-warriors-vs-grizzlies-memphis-tn-12-14-2026) |
+| Evan Mobley | 1630596 | 341 → 66483437 | [1766170](https://statsdmz.nba.com/pdfs/20261215/20261215_SASCLE.pdf#page=1) |
+| Dejounte Murray | 1627749 | 408 → 58613522 | [1754921](https://statsdmz.nba.com/pdfs/20261214/20261214_ATLPHX.pdf#page=1) |
+| Lauri Markkanen | 1628374 | 419 → 60996107 | [1754922](https://www.nba.com/jazz/game/0022600364-timberwolves-vs-jazz-salt-lake-city-ut-12-14-2026) |
+| Jaren Jackson Jr. | 1628991 | 420 → 64170482 | [1754922](https://www.nba.com/jazz/game/0022600364-timberwolves-vs-jazz-salt-lake-city-ut-12-14-2026) |

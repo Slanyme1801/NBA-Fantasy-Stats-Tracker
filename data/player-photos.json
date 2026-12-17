@@ -1,12 +1,12 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-16",
+  "updatedAt": "2026-12-17",
   "scope": {
     "targetCount": 341,
     "description": "200 meilleurs joueurs par moyenne fantasy pondérée sur 2021-22 à 2025-26, plus effectifs actuels 2026-27 POR PHX GSW OKC MIN MIL NOP MIA ; effectif des rookies actifs NBA 2026–27 ajouté le 12 novembre 2026",
     "status": "partial",
-    "coveredCount": 275,
-    "transparentCount": 272,
+    "coveredCount": 286,
+    "transparentCount": 283,
     "selectionConstraint": "Tête sans maillot visible, tenue civile ou club actuel vérifié ; exceptions choisies explicitement par l’utilisateur documentées individuellement."
   },
   "players": {
@@ -3675,6 +3675,35 @@
         "source": "https://www.nba.com/player/1629636/darius-garland"
       }
     },
+    "1629638": {
+      "nbaId": 1629638,
+      "name": "Nickeil Alexander-Walker",
+      "path": "assets/player-photos/1629638-nickeil-alexander-walker.png",
+      "alt": "Portrait de Nickeil Alexander-Walker, visage seul sur fond transparent",
+      "source": "https://commons.wikimedia.org/wiki/File:2023-08-09_Deutschland_gegen_Kanada_(Basketball-L%C3%A4nderspiel)_by_Sandro_Halank%E2%80%93059.jpg",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/a/a3/2023-08-09_Deutschland_gegen_Kanada_(Basketball-L%C3%A4nderspiel)_by_Sandro_Halank%E2%80%93059.jpg",
+      "author": "Sandro Halank",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "rightsStatus": "Source vérifiée, adaptation publiée sous CC BY-SA 4.0.",
+      "mime": "image/png",
+      "transparent": true,
+      "width": 400,
+      "height": 536,
+      "sha256": "3aded2d02dad7e6b874a92948465439749228df20c75f2bc36a16baf0827a8ff",
+      "transformations": "Recadrage et masque de détourage tracé à la main, sans génération ni retouche du visage.",
+      "displayBounds": [
+        32,
+        25,
+        334,
+        488
+      ],
+      "clubAudit": {
+        "date": "2026-12-17",
+        "status": "head-only-no-jersey",
+        "source": "https://commons.wikimedia.org/wiki/File:2023-08-09_Deutschland_gegen_Kanada_(Basketball-L%C3%A4nderspiel)_by_Sandro_Halank%E2%80%93059.jpg"
+      }
+    },
     "1629639": {
       "nbaId": 1629639,
       "name": "Tyler Herro",
@@ -5658,6 +5687,35 @@
         1090
       ]
     },
+    "1631200": {
+      "nbaId": 1631200,
+      "name": "Kris Murray",
+      "path": "assets/player-photos/1631200-kris-murray.png",
+      "alt": "Portrait de Kris Murray, visage seul sur fond transparent",
+      "source": "https://commons.wikimedia.org/wiki/File:Kris_Murray_2024_(cropped).jpg",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/8/84/Kris_Murray_2024_(cropped).jpg",
+      "author": "Frenchieinportland",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "rightsStatus": "Source vérifiée, adaptation publiée sous CC BY 4.0.",
+      "mime": "image/png",
+      "transparent": true,
+      "width": 431,
+      "height": 620,
+      "sha256": "222442032e89fb13e6e6c7a58f10be744b1655fef264920bf0bdfad021501d26",
+      "transformations": "Recadrage et masque de détourage tracé à la main, sans génération ni retouche du visage.",
+      "displayBounds": [
+        7,
+        3,
+        419,
+        605
+      ],
+      "clubAudit": {
+        "date": "2026-12-17",
+        "status": "head-only-no-jersey",
+        "source": "https://commons.wikimedia.org/wiki/File:Kris_Murray_2024_(cropped).jpg"
+      }
+    },
     "1631212": {
       "nbaId": 1631212,
       "name": "Peyton Watson",
@@ -5688,6 +5746,35 @@
         1171,
         1115
       ]
+    },
+    "1631217": {
+      "nbaId": 1631217,
+      "name": "Moussa Diabaté",
+      "path": "assets/player-photos/1631217-moussa-diabate.png",
+      "alt": "Portrait de Moussa Diabaté, visage seul sur fond transparent",
+      "source": "https://commons.wikimedia.org/wiki/File:Moussa_Diabate_2022_(cropped).jpg",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/0/0f/Moussa_Diabate_2022_(cropped).jpg",
+      "author": "Alexander Jonesi",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+      "rightsStatus": "Source vérifiée, adaptation publiée sous CC BY-SA 2.0.",
+      "mime": "image/png",
+      "transparent": true,
+      "width": 399,
+      "height": 541,
+      "sha256": "dd5afb57ba28086ac281895801bd02a620ec0405927c1e0da2b7581e5a5e764f",
+      "transformations": "Recadrage et masque de détourage tracé à la main, sans génération ni retouche du visage.",
+      "displayBounds": [
+        7,
+        7,
+        384,
+        526
+      ],
+      "clubAudit": {
+        "date": "2026-12-17",
+        "status": "head-only-no-jersey",
+        "source": "https://commons.wikimedia.org/wiki/File:Moussa_Diabate_2022_(cropped).jpg"
+      }
     },
     "1631221": {
       "nbaId": 1631221,
@@ -6976,6 +7063,35 @@
         "source": "https://www.nba.com/player/1642852"
       }
     },
+    "1642855": {
+      "nbaId": 1642855,
+      "name": "Noa Essengue",
+      "path": "assets/player-photos/1642855-noa-essengue.png",
+      "alt": "Portrait de Noa Essengue, visage seul sur fond transparent",
+      "source": "https://commons.wikimedia.org/wiki/File:2025-05-21_ALBA_Berlin_gegen_ratiopharm_Ulm_(Basketball-Bundesliga_2024-25)_by_Sandro_Halank%E2%80%93029.jpg",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/8/84/2025-05-21_ALBA_Berlin_gegen_ratiopharm_Ulm_(Basketball-Bundesliga_2024-25)_by_Sandro_Halank%E2%80%93029.jpg",
+      "author": "Sandro Halank",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "rightsStatus": "Source vérifiée, adaptation publiée sous CC BY-SA 4.0.",
+      "mime": "image/png",
+      "transparent": true,
+      "width": 432,
+      "height": 620,
+      "sha256": "211a2264910db07c69885700c4f911bd169bd187cc3757b489bb6b4be6909804",
+      "transformations": "Recadrage et masque de détourage tracé à la main, sans génération ni retouche du visage.",
+      "displayBounds": [
+        6,
+        2,
+        419,
+        614
+      ],
+      "clubAudit": {
+        "date": "2026-12-17",
+        "status": "head-only-no-jersey",
+        "source": "https://commons.wikimedia.org/wiki/File:2025-05-21_ALBA_Berlin_gegen_ratiopharm_Ulm_(Basketball-Bundesliga_2024-25)_by_Sandro_Halank%E2%80%93029.jpg"
+      }
+    },
     "1642856": {
       "nbaId": 1642856,
       "name": "Egor Dëmin",
@@ -7032,6 +7148,35 @@
         "source": "https://www.nba.com/players"
       },
       "provenance": "user-provided"
+    },
+    "1642864": {
+      "nbaId": 1642864,
+      "name": "Hugo González",
+      "path": "assets/player-photos/1642864-hugo-gonzalez.png",
+      "alt": "Portrait de Hugo González, visage seul sur fond transparent",
+      "source": "https://commons.wikimedia.org/wiki/File:Hugo_Gonz%C3%A1lez_9_Real_Madrid_Baloncesto_Euroleague_20250206_(6).jpg",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e9/Hugo_Gonz%C3%A1lez_9_Real_Madrid_Baloncesto_Euroleague_20250206_(6).jpg",
+      "author": "Zafer / WikiPortraits",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "rightsStatus": "Source vérifiée, adaptation publiée sous CC BY 4.0.",
+      "mime": "image/png",
+      "transparent": true,
+      "width": 470,
+      "height": 620,
+      "sha256": "f1070c8c82bfb3ee5df5f02f9eae1ca9a1f41d06c83a18010d89943021d6244c",
+      "transformations": "Recadrage et masque de détourage tracé à la main, sans génération ni retouche du visage.",
+      "displayBounds": [
+        9,
+        5,
+        455,
+        609
+      ],
+      "clubAudit": {
+        "date": "2026-12-17",
+        "status": "head-only-no-jersey",
+        "source": "https://commons.wikimedia.org/wiki/File:Hugo_Gonz%C3%A1lez_9_Real_Madrid_Baloncesto_Euroleague_20250206_(6).jpg"
+      }
     },
     "1642865": {
       "nbaId": 1642865,
@@ -7156,6 +7301,35 @@
         938,
         1115
       ]
+    },
+    "1642881": {
+      "nbaId": 1642881,
+      "name": "Bogoljub Marković",
+      "path": "assets/player-photos/1642881-bogoljub-markovic.png",
+      "alt": "Portrait de Bogoljub Marković, visage seul sur fond transparent",
+      "source": "https://commons.wikimedia.org/wiki/File:Bogoljub_Markovi%C4%87_6_Serbia_20260302_(2).jpg",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/4/4b/Bogoljub_Markovi%C4%87_6_Serbia_20260302_(2).jpg",
+      "author": "Zafer / WikiPortraits",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "rightsStatus": "Source vérifiée, adaptation publiée sous CC BY 4.0.",
+      "mime": "image/png",
+      "transparent": true,
+      "width": 395,
+      "height": 620,
+      "sha256": "f7489085b1bd93011c7956f879376ff9d7eb1bd94c1fa28e017d620a829a553e",
+      "transformations": "Recadrage et masque de détourage tracé à la main, sans génération ni retouche du visage.",
+      "displayBounds": [
+        4,
+        3,
+        386,
+        611
+      ],
+      "clubAudit": {
+        "date": "2026-12-17",
+        "status": "head-only-no-jersey",
+        "source": "https://commons.wikimedia.org/wiki/File:Bogoljub_Markovi%C4%87_6_Serbia_20260302_(2).jpg"
+      }
     },
     "1642882": {
       "nbaId": 1642882,
@@ -7523,6 +7697,93 @@
         "source": "https://commons.wikimedia.org/wiki/File:Washington_Wizards_vs._Boston_Celtics.jpg"
       }
     },
+    "1643409": {
+      "nbaId": 1643409,
+      "name": "Cameron Boozer",
+      "path": "assets/player-photos/1643409-cameron-boozer.png",
+      "alt": "Portrait de Cameron Boozer, visage seul sur fond transparent",
+      "source": "https://commons.wikimedia.org/wiki/File:Boozer_%E2%80%93_Clemson_%E2%80%93_February_14_2026_(cropped)_(cropped).png",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/e/ed/Boozer_%E2%80%93_Clemson_%E2%80%93_February_14_2026_(cropped)_(cropped).png",
+      "author": "CIarke",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "rightsStatus": "Source vérifiée, adaptation publiée sous CC BY 4.0.",
+      "mime": "image/png",
+      "transparent": true,
+      "width": 323,
+      "height": 370,
+      "sha256": "36a7df1998d676a449eb16c026880090da19ebe17639ff03c3bbf877665ae93d",
+      "transformations": "Recadrage et masque de détourage tracé à la main, sans génération ni retouche du visage.",
+      "displayBounds": [
+        12,
+        6,
+        302,
+        357
+      ],
+      "clubAudit": {
+        "date": "2026-12-17",
+        "status": "head-only-no-jersey",
+        "source": "https://commons.wikimedia.org/wiki/File:Boozer_%E2%80%93_Clemson_%E2%80%93_February_14_2026_(cropped)_(cropped).png"
+      }
+    },
+    "1643419": {
+      "nbaId": 1643419,
+      "name": "Hannes Steinbach",
+      "path": "assets/player-photos/1643419-hannes-steinbach.png",
+      "alt": "Portrait de Hannes Steinbach, visage seul sur fond transparent",
+      "source": "https://commons.wikimedia.org/wiki/File:Hannes_Steinbach_at_the_2024_U18_EuroBasket.jpg",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/e/ec/Hannes_Steinbach_at_the_2024_U18_EuroBasket.jpg",
+      "author": "Pajicz",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "rightsStatus": "Source vérifiée, adaptation publiée sous CC BY-SA 4.0.",
+      "mime": "image/png",
+      "transparent": true,
+      "width": 450,
+      "height": 578,
+      "sha256": "41d4a470079002df5682b0bcf064b78244ea4143601b5ef7e71c3ada91292625",
+      "transformations": "Recadrage et masque de détourage tracé à la main, sans génération ni retouche du visage.",
+      "displayBounds": [
+        24,
+        24,
+        397,
+        517
+      ],
+      "clubAudit": {
+        "date": "2026-12-17",
+        "status": "head-only-no-jersey",
+        "source": "https://commons.wikimedia.org/wiki/File:Hannes_Steinbach_at_the_2024_U18_EuroBasket.jpg"
+      }
+    },
+    "1643515": {
+      "nbaId": 1643515,
+      "name": "Christian Anderson Jr.",
+      "path": "assets/player-photos/1643515-christian-anderson.png",
+      "alt": "Portrait de Christian Anderson Jr., visage seul sur fond transparent",
+      "source": "https://commons.wikimedia.org/wiki/File:Christian_Anderson_Jr._March_Madness.jpg",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/6/63/Christian_Anderson_Jr._March_Madness.jpg",
+      "author": "Runnareport",
+      "license": "CC0 1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "rightsStatus": "Source vérifiée, adaptation publiée sous CC0 1.0.",
+      "mime": "image/png",
+      "transparent": true,
+      "width": 335,
+      "height": 308,
+      "sha256": "e450715189e76a0c2d596026f855dee7d70863f3f5fdcecc35c90a3d5ae75101",
+      "transformations": "Recadrage et masque de détourage tracé à la main, sans génération ni retouche du visage.",
+      "displayBounds": [
+        19,
+        20,
+        302,
+        268
+      ],
+      "clubAudit": {
+        "date": "2026-12-17",
+        "status": "head-only-no-jersey",
+        "source": "https://commons.wikimedia.org/wiki/File:Christian_Anderson_Jr._March_Madness.jpg"
+      }
+    },
     "1643516": {
       "nbaId": 1643516,
       "name": "Morez Johnson Jr.",
@@ -7570,6 +7831,64 @@
         "status": "head-only-no-jersey",
         "currentTeam": "PHX",
         "source": "https://hoopsnightly.com/players/koa-peat"
+      }
+    },
+    "1643530": {
+      "nbaId": 1643530,
+      "name": "Aday Mara",
+      "path": "assets/player-photos/1643530-aday-mara.png",
+      "alt": "Portrait de Aday Mara, visage seul sur fond transparent",
+      "source": "https://commons.wikimedia.org/wiki/File:20260211_Aday_Mara_05.jpg",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/8/8f/20260211_Aday_Mara_05.jpg",
+      "author": "TonyTheTiger",
+      "license": "CC0 1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "rightsStatus": "Source vérifiée, adaptation publiée sous CC0 1.0.",
+      "mime": "image/png",
+      "transparent": true,
+      "width": 270,
+      "height": 336,
+      "sha256": "eb2f5830f213da63cd2d27d9f28f8fe234ca93865acd9784dc4027510add9090",
+      "transformations": "Recadrage et masque de détourage tracé à la main, sans génération ni retouche du visage.",
+      "displayBounds": [
+        24,
+        9,
+        226,
+        314
+      ],
+      "clubAudit": {
+        "date": "2026-12-17",
+        "status": "head-only-no-jersey",
+        "source": "https://commons.wikimedia.org/wiki/File:20260211_Aday_Mara_05.jpg"
+      }
+    },
+    "1643551": {
+      "nbaId": 1643551,
+      "name": "Ja’Kobi Gillespie",
+      "path": "assets/player-photos/1643551-jakobi-gillespie.png",
+      "alt": "Portrait de Ja’Kobi Gillespie, visage seul sur fond transparent",
+      "source": "https://commons.wikimedia.org/wiki/File:Ja%27Kobi_Gillespie.jpg",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/a/a6/Ja%27Kobi_Gillespie.jpg",
+      "author": "Marc-Grégor Campredon / MGoBlog",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "rightsStatus": "Source vérifiée, adaptation publiée sous CC BY-SA 4.0.",
+      "mime": "image/png",
+      "transparent": true,
+      "width": 623,
+      "height": 664,
+      "sha256": "269bdfdf4c01189449ed51f1d4364a14c632cda7849352ca8e5d6c8570115621",
+      "transformations": "Recadrage et masque de détourage tracé à la main, sans génération ni retouche du visage.",
+      "displayBounds": [
+        26,
+        22,
+        574,
+        618
+      ],
+      "clubAudit": {
+        "date": "2026-12-17",
+        "status": "head-only-no-jersey",
+        "source": "https://commons.wikimedia.org/wiki/File:Ja%27Kobi_Gillespie.jpg"
       }
     },
     "1643553": {
